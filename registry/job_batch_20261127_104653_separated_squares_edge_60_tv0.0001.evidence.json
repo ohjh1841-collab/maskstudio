@@ -1,0 +1,288 @@
+{
+ "schema": "maskstudio-evidence/1",
+ "id": "job_batch_20261127_104653_separated_squares_edge_60_tv0.0001",
+ "path": "maskstudio_jobs/job_batch_20261127_104653_separated_squares_edge_60_tv0.0001/result",
+ "created_utc": "2026-11-29T09:55:50.989451+00:00",
+ "mode": "edge",
+ "status": "executed",
+ "condition_key": "6a9c790307a2459cd7a9a06f81bd2f9280c2b6bc223ddb8d68a3cdd5bd6a754e",
+ "inputs": {
+  "target_array_sha256": "4a107d159d2371d7324256e412f98c441f787918d1caaa7918192af8d8563404",
+  "recorded_target_sha256": "950d8ed9cb8dcf98516881a5658e7dba0d8aa7d2df586dba55df55490d8ce68d"
+ },
+ "optics": {
+  "wavelength": 193.368,
+  "NA": 1.35,
+  "period": 720,
+  "source": "annular",
+  "sigma_in": 0.6,
+  "sigma_out": 0.8,
+  "source_samples": 31,
+  "focus": 0,
+  "reduction": 0.25,
+  "index": 1.44,
+  "mode": "vector",
+  "method": "abbe",
+  "normalization_intensity": 1
+ },
+ "config": {
+  "iterations": 60,
+  "learning_rate": 0.1,
+  "initial_softness": 0.15,
+  "doses": [
+   0.95,
+   1.0,
+   1.05
+  ],
+  "temperature": 0.03,
+  "binary_weight": 0.001,
+  "tv_weight": 0.0001,
+  "evaluate_every": 5,
+  "mask_thresholds": [
+   0.4,
+   0.45,
+   0.5,
+   0.55,
+   0.6
+  ],
+  "fixed_threshold": null,
+  "seed": 0
+ },
+ "threshold": 0.43040555715560913,
+ "code": {
+  "recorded_worker_sha256": "0a9d5a94cdc149d82e1e74bf024b6ef43941bad0c08530638287e5300ff1fdc9",
+  "recorded_source_hashes": {
+   "Mask.py": "fe600cb08b9e162cfa0b652c56a55ee30c9d4ab7c75785b7fb72949f6e5893ab",
+   "ImagingModel.py": "910b69c098fec1d14b296e9ccab8822d4bd53b43bc2b704e097cbe16e35c991f",
+   "Calculate2DAerialImage.py": "a51269f17f22162415e93cb804a4c19fb9a2d11cbed64108f5224be441be30e6"
+  },
+  "recorded_coordinate_adapter_sha256": "73da18fc69cb8834dd91e960f6ff1558af918da3f5bb84940bffcc0b1c8fab94",
+  "torch": "2.14.0",
+  "python": "3.11.16"
+ },
+ "files_sha256": {
+  "target.csv": "5cc216e2117b64fe0388d6274704f421f2df19487e4f588c58c849af65058e71",
+  "best_binary_mask.csv": "825bf2a1b2b48b3c1c1736de201cf6919ce2451b36c1286256a5a9dc51ad20b1",
+  "initial_aerial_raw.csv": "e3a8c8b5cb19bf341b8359a799cc7cbc6cdb6565ccd46541a4f01d044771e9c9",
+  "best_aerial_raw.csv": "8bce911ad6beec9008c60a5a15dad67cca2107216095f1cc3c5dd2b51e3932f1",
+  "summary.json": "a666de00e57a2991149b20dbbd3d4f5cef79a609629cb67cd99312e87b26ec08",
+  "settings.json": "987370b63fe5b5029edf24ef395c3e1bbd8a2d116347d6b63c82b9fb6b453de9"
+ },
+ "metrics": {
+  "after": [
+   {
+    "dose": 0.95,
+    "iou": 0.8065083553210203,
+    "missing": 217,
+    "extra": 3
+   },
+   {
+    "dose": 1.0,
+    "iou": 0.8318739054290718,
+    "missing": 184,
+    "extra": 8
+   },
+   {
+    "dose": 1.05,
+    "iou": 0.8468233246301131,
+    "missing": 161,
+    "extra": 15
+   }
+  ],
+  "before": [
+   {
+    "dose": 0.95,
+    "iou": 0.7548500881834215,
+    "missing": 278,
+    "extra": 0
+   },
+   {
+    "dose": 1.0,
+    "iou": 0.7865961199294532,
+    "missing": 242,
+    "extra": 0
+   },
+   {
+    "dose": 1.05,
+    "iou": 0.8077601410934744,
+    "missing": 218,
+    "extra": 0
+   }
+  ]
+ },
+ "recompute": {
+  "n": 6,
+  "all_match": true,
+  "checks": [
+   {
+    "state": "after",
+    "dose": 0.95,
+    "saved": {
+     "iou": 0.8065083553210203,
+     "missing": 217,
+     "extra": 3
+    },
+    "recomputed": {
+     "iou": 0.8065083553210203,
+     "missing": 217,
+     "extra": 3
+    },
+    "match": true
+   },
+   {
+    "state": "after",
+    "dose": 1.0,
+    "saved": {
+     "iou": 0.8318739054290718,
+     "missing": 184,
+     "extra": 8
+    },
+    "recomputed": {
+     "iou": 0.8318739054290718,
+     "missing": 184,
+     "extra": 8
+    },
+    "match": true
+   },
+   {
+    "state": "after",
+    "dose": 1.05,
+    "saved": {
+     "iou": 0.8468233246301131,
+     "missing": 161,
+     "extra": 15
+    },
+    "recomputed": {
+     "iou": 0.8468233246301131,
+     "missing": 161,
+     "extra": 15
+    },
+    "match": true
+   },
+   {
+    "state": "before",
+    "dose": 0.95,
+    "saved": {
+     "iou": 0.7548500881834215,
+     "missing": 278,
+     "extra": 0
+    },
+    "recomputed": {
+     "iou": 0.7548500881834215,
+     "missing": 278,
+     "extra": 0
+    },
+    "match": true
+   },
+   {
+    "state": "before",
+    "dose": 1.0,
+    "saved": {
+     "iou": 0.7865961199294532,
+     "missing": 242,
+     "extra": 0
+    },
+    "recomputed": {
+     "iou": 0.7865961199294532,
+     "missing": 242,
+     "extra": 0
+    },
+    "match": true
+   },
+   {
+    "state": "before",
+    "dose": 1.05,
+    "saved": {
+     "iou": 0.8077601410934744,
+     "missing": 218,
+     "extra": 0
+    },
+    "recomputed": {
+     "iou": 0.8077601410934744,
+     "missing": 218,
+     "extra": 0
+    },
+    "match": true
+   }
+  ]
+ },
+ "gates": {
+  "hashes_recorded": true,
+  "recompute_match": true,
+  "topology_recorded": true,
+  "theory_suite": true,
+  "uncertainty": true
+ },
+ "validation": {
+  "theory": {
+   "known_answer": true,
+   "rotation": true,
+   "translation": false,
+   "clear_field": 0.0,
+   "note": "투명 마스크·평행이동 불통과는 격자 가장자리 인공물(E_period_diagnosis)로 기록, 핵심 게이트에서는 제외"
+  },
+  "uncertainty": {
+   "iou_nominal": 0.8318739054290718,
+   "iou_mean": 0.8049361598211933,
+   "iou_2sigma": 0.06648886439811447,
+   "iou_p05": 0.7574955908289241,
+   "samples": 64,
+   "significance": null
+  }
+ },
+ "topology": [
+  {
+   "state": "after",
+   "dose": 0.95,
+   "split": 0,
+   "merged": 0,
+   "lost": 0,
+   "extra": 0
+  },
+  {
+   "state": "after",
+   "dose": 1.0,
+   "split": 0,
+   "merged": 0,
+   "lost": 0,
+   "extra": 0
+  },
+  {
+   "state": "after",
+   "dose": 1.05,
+   "split": 0,
+   "merged": 0,
+   "lost": 0,
+   "extra": 0
+  },
+  {
+   "state": "before",
+   "dose": 0.95,
+   "split": 0,
+   "merged": 0,
+   "lost": 0,
+   "extra": 0
+  },
+  {
+   "state": "before",
+   "dose": 1.0,
+   "split": 0,
+   "merged": 0,
+   "lost": 0,
+   "extra": 0
+  },
+  {
+   "state": "before",
+   "dose": 1.05,
+   "split": 0,
+   "merged": 0,
+   "lost": 0,
+   "extra": 0
+  }
+ ],
+ "warnings": [],
+ "review": {
+  "state": "draft",
+  "history": []
+ }
+}

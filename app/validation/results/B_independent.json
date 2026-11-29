@@ -1,0 +1,490 @@
+{
+ "cases": [
+  {
+   "NA": 0.3,
+   "pattern": "dense_squares",
+   "grid": "dx=P/(N-1)=9nm",
+   "source_points": 192,
+   "max_abs_diff": 0.0036029267025476305,
+   "rel_diff": 0.027237996574835267,
+   "rel_diff_after_scale": 0.02029783687212641,
+   "best_scale": 1.0204128239032808,
+   "corr": 0.9998136245717609
+  },
+  {
+   "NA": 0.3,
+   "pattern": "dense_squares",
+   "grid": "dx=P/N=8.89nm",
+   "source_points": 192,
+   "max_abs_diff": 0.003288911574941829,
+   "rel_diff": 0.02486405347903891,
+   "rel_diff_after_scale": 0.017585065303143178,
+   "best_scale": 1.0212609547966807,
+   "corr": 0.9998915386766685
+  },
+  {
+   "NA": 0.3,
+   "pattern": "cross",
+   "grid": "dx=P/(N-1)=9nm",
+   "source_points": 192,
+   "max_abs_diff": 0.0021790820146545264,
+   "rel_diff": 0.013317806235755078,
+   "rel_diff_after_scale": 0.00918762209389986,
+   "best_scale": 1.0131602651740121,
+   "corr": 0.9999541753713859
+  },
+  {
+   "NA": 0.3,
+   "pattern": "cross",
+   "grid": "dx=P/N=8.89nm",
+   "source_points": 192,
+   "max_abs_diff": 0.003904001174822619,
+   "rel_diff": 0.023859923968346276,
+   "rel_diff_after_scale": 0.006823509228154549,
+   "best_scale": 1.0193688764563271,
+   "corr": 0.9999648164802479
+  },
+  {
+   "NA": 0.3,
+   "pattern": "line_space",
+   "grid": "dx=P/(N-1)=9nm",
+   "source_points": 192,
+   "max_abs_diff": 0.00493284867745894,
+   "rel_diff": 0.018668923319327707,
+   "rel_diff_after_scale": 0.016570007195161798,
+   "best_scale": 1.01239628670825,
+   "corr": 0.99989452055104
+  },
+  {
+   "NA": 0.3,
+   "pattern": "line_space",
+   "grid": "dx=P/N=8.89nm",
+   "source_points": 192,
+   "max_abs_diff": 0.004144978222707353,
+   "rel_diff": 0.01568713853997013,
+   "rel_diff_after_scale": 0.013004251836811457,
+   "best_scale": 1.015571027162869,
+   "corr": 0.9999451500312377
+  },
+  {
+   "NA": 0.3,
+   "pattern": "l_corner",
+   "grid": "dx=P/(N-1)=9nm",
+   "source_points": 192,
+   "max_abs_diff": 0.003039391473810344,
+   "rel_diff": 0.030434632802882097,
+   "rel_diff_after_scale": 0.027571859913537337,
+   "best_scale": 1.0137932289658464,
+   "corr": 0.9997568401223424
+  },
+  {
+   "NA": 0.3,
+   "pattern": "l_corner",
+   "grid": "dx=P/N=8.89nm",
+   "source_points": 192,
+   "max_abs_diff": 0.0028709266750486344,
+   "rel_diff": 0.02874772792909288,
+   "rel_diff_after_scale": 0.02433301719389213,
+   "best_scale": 1.0204379762690474,
+   "corr": 0.9998140056109932
+  },
+  {
+   "NA": 0.3,
+   "pattern": "separated_squares",
+   "grid": "dx=P/(N-1)=9nm",
+   "source_points": 192,
+   "max_abs_diff": 0.006127453292625609,
+   "rel_diff": 0.051012860471173586,
+   "rel_diff_after_scale": 0.03627860351070154,
+   "best_scale": 1.0281207703404682,
+   "corr": 0.999082709361729
+  },
+  {
+   "NA": 0.3,
+   "pattern": "separated_squares",
+   "grid": "dx=P/N=8.89nm",
+   "source_points": 192,
+   "max_abs_diff": 0.0057624448072119555,
+   "rel_diff": 0.047974056901734646,
+   "rel_diff_after_scale": 0.03255326681660099,
+   "best_scale": 1.0292613339301513,
+   "corr": 0.9992656656039401
+  },
+  {
+   "NA": 0.5,
+   "pattern": "dense_squares",
+   "grid": "dx=P/(N-1)=9nm",
+   "source_points": 192,
+   "max_abs_diff": 0.004381340251519011,
+   "rel_diff": 0.03400385770761023,
+   "rel_diff_after_scale": 0.0334441243060579,
+   "best_scale": 0.9976607469498955,
+   "corr": 0.9995565034386621
+  },
+  {
+   "NA": 0.5,
+   "pattern": "dense_squares",
+   "grid": "dx=P/N=8.89nm",
+   "source_points": 192,
+   "max_abs_diff": 0.003107628775922012,
+   "rel_diff": 0.024118502704256025,
+   "rel_diff_after_scale": 0.02281020634420172,
+   "best_scale": 1.0107815282055421,
+   "corr": 0.9997501827774694
+  },
+  {
+   "NA": 0.5,
+   "pattern": "cross",
+   "grid": "dx=P/(N-1)=9nm",
+   "source_points": 192,
+   "max_abs_diff": 0.023541064293286063,
+   "rel_diff": 0.0689429334111545,
+   "rel_diff_after_scale": 0.030841820091586702,
+   "best_scale": 0.9643562699853568,
+   "corr": 0.999639134898268
+  },
+  {
+   "NA": 0.5,
+   "pattern": "cross",
+   "grid": "dx=P/N=8.89nm",
+   "source_points": 192,
+   "max_abs_diff": 0.003931805556423473,
+   "rel_diff": 0.011514781374579581,
+   "rel_diff_after_scale": 0.011176558945541181,
+   "best_scale": 0.9974542107230715,
+   "corr": 0.9999148710070231
+  },
+  {
+   "NA": 0.5,
+   "pattern": "line_space",
+   "grid": "dx=P/(N-1)=9nm",
+   "source_points": 192,
+   "max_abs_diff": 0.009568996106271987,
+   "rel_diff": 0.03612476584333812,
+   "rel_diff_after_scale": 0.02195550125799067,
+   "best_scale": 0.9859804278810245,
+   "corr": 0.9997001933807
+  },
+  {
+   "NA": 0.5,
+   "pattern": "line_space",
+   "grid": "dx=P/N=8.89nm",
+   "source_points": 192,
+   "max_abs_diff": 0.0038644572548683642,
+   "rel_diff": 0.014589055308759766,
+   "rel_diff_after_scale": 0.014207892436558688,
+   "best_scale": 1.0026223206244946,
+   "corr": 0.999894897324141
+  },
+  {
+   "NA": 0.5,
+   "pattern": "l_corner",
+   "grid": "dx=P/(N-1)=9nm",
+   "source_points": 192,
+   "max_abs_diff": 0.010930690132721965,
+   "rel_diff": 0.05008529309439888,
+   "rel_diff_after_scale": 0.01884005904351635,
+   "best_scale": 0.9691063122733659,
+   "corr": 0.9997382787757813
+  },
+  {
+   "NA": 0.5,
+   "pattern": "l_corner",
+   "grid": "dx=P/N=8.89nm",
+   "source_points": 192,
+   "max_abs_diff": 0.0027891886857227405,
+   "rel_diff": 0.012780284787491013,
+   "rel_diff_after_scale": 0.014077354396382344,
+   "best_scale": 1.0069439646753287,
+   "corr": 0.9999164931899782
+  },
+  {
+   "NA": 0.5,
+   "pattern": "separated_squares",
+   "grid": "dx=P/(N-1)=9nm",
+   "source_points": 192,
+   "max_abs_diff": 0.011483901573093258,
+   "rel_diff": 0.03040538411965737,
+   "rel_diff_after_scale": 0.02033671725590436,
+   "best_scale": 0.982395463057596,
+   "corr": 0.9999035076805302
+  },
+  {
+   "NA": 0.5,
+   "pattern": "separated_squares",
+   "grid": "dx=P/N=8.89nm",
+   "source_points": 192,
+   "max_abs_diff": 0.005635211828184768,
+   "rel_diff": 0.014920084358180619,
+   "rel_diff_after_scale": 0.014554084794972387,
+   "best_scale": 1.0068484335841725,
+   "corr": 0.9999420241875407
+  },
+  {
+   "NA": 0.8,
+   "pattern": "dense_squares",
+   "grid": "dx=P/(N-1)=9nm",
+   "source_points": 192,
+   "max_abs_diff": 0.021696986403167473,
+   "rel_diff": 0.061421870671804144,
+   "rel_diff_after_scale": 0.045147334788058754,
+   "best_scale": 0.9809766748548235,
+   "corr": 0.999239578614179
+  },
+  {
+   "NA": 0.8,
+   "pattern": "dense_squares",
+   "grid": "dx=P/N=8.89nm",
+   "source_points": 192,
+   "max_abs_diff": 0.00787919980079449,
+   "rel_diff": 0.022305180183504796,
+   "rel_diff_after_scale": 0.020958471044030196,
+   "best_scale": 0.9983504046681665,
+   "corr": 0.9998225184186903
+  },
+  {
+   "NA": 0.8,
+   "pattern": "cross",
+   "grid": "dx=P/(N-1)=9nm",
+   "source_points": 192,
+   "max_abs_diff": 0.027026016812469078,
+   "rel_diff": 0.04225464445445754,
+   "rel_diff_after_scale": 0.013725236556070802,
+   "best_scale": 0.96747177619748,
+   "corr": 0.9998039040481077
+  },
+  {
+   "NA": 0.8,
+   "pattern": "cross",
+   "grid": "dx=P/N=8.89nm",
+   "source_points": 192,
+   "max_abs_diff": 0.018999640639915882,
+   "rel_diff": 0.029705563552809854,
+   "rel_diff_after_scale": 0.0182017872950089,
+   "best_scale": 0.9888280915778397,
+   "corr": 0.9999206991152547
+  },
+  {
+   "NA": 0.8,
+   "pattern": "line_space",
+   "grid": "dx=P/(N-1)=9nm",
+   "source_points": 192,
+   "max_abs_diff": 0.016637656186734517,
+   "rel_diff": 0.03214528146238053,
+   "rel_diff_after_scale": 0.027179087451722903,
+   "best_scale": 0.9846937019173994,
+   "corr": 0.9997176327681123
+  },
+  {
+   "NA": 0.8,
+   "pattern": "line_space",
+   "grid": "dx=P/N=8.89nm",
+   "source_points": 192,
+   "max_abs_diff": 0.0070476523477008834,
+   "rel_diff": 0.013616627596048233,
+   "rel_diff_after_scale": 0.010855287457542757,
+   "best_scale": 1.0028507394679862,
+   "corr": 0.9999012762591422
+  },
+  {
+   "NA": 0.8,
+   "pattern": "l_corner",
+   "grid": "dx=P/(N-1)=9nm",
+   "source_points": 192,
+   "max_abs_diff": 0.03066142986820425,
+   "rel_diff": 0.06650244866090256,
+   "rel_diff_after_scale": 0.02703896001826846,
+   "best_scale": 0.9629972826671103,
+   "corr": 0.9996237941078238
+  },
+  {
+   "NA": 0.8,
+   "pattern": "l_corner",
+   "grid": "dx=P/N=8.89nm",
+   "source_points": 192,
+   "max_abs_diff": 0.016176658396350574,
+   "rel_diff": 0.035086015203219495,
+   "rel_diff_after_scale": 0.019096697508236796,
+   "best_scale": 0.9845372402750181,
+   "corr": 0.9998265321556928
+  },
+  {
+   "NA": 0.8,
+   "pattern": "separated_squares",
+   "grid": "dx=P/(N-1)=9nm",
+   "source_points": 192,
+   "max_abs_diff": 0.04814831655505414,
+   "rel_diff": 0.07748924629468124,
+   "rel_diff_after_scale": 0.03172283124312221,
+   "best_scale": 0.9569467003766011,
+   "corr": 0.9994639424038335
+  },
+  {
+   "NA": 0.8,
+   "pattern": "separated_squares",
+   "grid": "dx=P/N=8.89nm",
+   "source_points": 192,
+   "max_abs_diff": 0.03793249973829249,
+   "rel_diff": 0.06104804954982238,
+   "rel_diff_after_scale": 0.03538075242095169,
+   "best_scale": 0.9757408741046159,
+   "corr": 0.9995634472152121
+  },
+  {
+   "NA": 1.35,
+   "pattern": "dense_squares",
+   "grid": "dx=P/(N-1)=9nm",
+   "source_points": 192,
+   "max_abs_diff": 0.11948140100277926,
+   "rel_diff": 0.2024443281184192,
+   "rel_diff_after_scale": 0.12877276523949355,
+   "best_scale": 0.9319164064302604,
+   "corr": 0.9925966181568228
+  },
+  {
+   "NA": 1.35,
+   "pattern": "dense_squares",
+   "grid": "dx=P/N=8.89nm",
+   "source_points": 192,
+   "max_abs_diff": 0.13224775087292462,
+   "rel_diff": 0.22407510161366911,
+   "rel_diff_after_scale": 0.14368254725214338,
+   "best_scale": 0.9343238382550662,
+   "corr": 0.9917516709206348
+  },
+  {
+   "NA": 1.35,
+   "pattern": "cross",
+   "grid": "dx=P/(N-1)=9nm",
+   "source_points": 192,
+   "max_abs_diff": 0.07975093894595331,
+   "rel_diff": 0.0824756939275438,
+   "rel_diff_after_scale": 0.08552368658238127,
+   "best_scale": 1.0045301878303705,
+   "corr": 0.9967614021692885
+  },
+  {
+   "NA": 1.35,
+   "pattern": "cross",
+   "grid": "dx=P/N=8.89nm",
+   "source_points": 192,
+   "max_abs_diff": 0.07703356113370952,
+   "rel_diff": 0.07966547471645713,
+   "rel_diff_after_scale": 0.08499380089461056,
+   "best_scale": 1.0079526313474478,
+   "corr": 0.9969546051809628
+  },
+  {
+   "NA": 1.35,
+   "pattern": "line_space",
+   "grid": "dx=P/(N-1)=9nm",
+   "source_points": 192,
+   "max_abs_diff": 0.08768755846633888,
+   "rel_diff": 0.1051798215391001,
+   "rel_diff_after_scale": 0.10775361058619684,
+   "best_scale": 0.9870013392778378,
+   "corr": 0.9943472072106
+  },
+  {
+   "NA": 1.35,
+   "pattern": "line_space",
+   "grid": "dx=P/N=8.89nm",
+   "source_points": 192,
+   "max_abs_diff": 0.08506292069156943,
+   "rel_diff": 0.10203161057755297,
+   "rel_diff_after_scale": 0.10450279478556425,
+   "best_scale": 0.9877148648323917,
+   "corr": 0.9946265545402346
+  },
+  {
+   "NA": 1.35,
+   "pattern": "l_corner",
+   "grid": "dx=P/(N-1)=9nm",
+   "source_points": 192,
+   "max_abs_diff": 0.08061478322557447,
+   "rel_diff": 0.11003893498319585,
+   "rel_diff_after_scale": 0.0986786063228059,
+   "best_scale": 0.9805558460513866,
+   "corr": 0.9971621213668341
+  },
+  {
+   "NA": 1.35,
+   "pattern": "l_corner",
+   "grid": "dx=P/N=8.89nm",
+   "source_points": 192,
+   "max_abs_diff": 0.07333371826026991,
+   "rel_diff": 0.1001003033542591,
+   "rel_diff_after_scale": 0.09759978774084466,
+   "best_scale": 0.9848658750328877,
+   "corr": 0.9973878337646227
+  },
+  {
+   "NA": 1.35,
+   "pattern": "separated_squares",
+   "grid": "dx=P/(N-1)=9nm",
+   "source_points": 192,
+   "max_abs_diff": 0.04296152611225609,
+   "rel_diff": 0.049908191701999505,
+   "rel_diff_after_scale": 0.0511946650824905,
+   "best_scale": 0.9949798787087255,
+   "corr": 0.9988342628598847
+  },
+  {
+   "NA": 1.35,
+   "pattern": "separated_squares",
+   "grid": "dx=P/N=8.89nm",
+   "source_points": 192,
+   "max_abs_diff": 0.0458409188326695,
+   "rel_diff": 0.05325316793725335,
+   "rel_diff_after_scale": 0.04899208831458369,
+   "best_scale": 1.0045381192467266,
+   "corr": 0.9990242487820116
+  }
+ ],
+ "note": "TorchLitho scalar 모드는 Calculate2DAerialImage.py 111행 TypeError(obliqueRaysMatrix가 int)로 실행 불가(1차 실행 기록). 그래서 TorchLitho 벡터 모드와 비교하고, NA가 낮을수록 벡터≈스칼라이므로 차이가 NA에 따라 줄어드는지 본다.",
+ "summary": [
+  {
+   "NA": 0.3,
+   "grid": "dx=P/(N-1)=9nm",
+   "worst_rel_diff": 0.051012860471173586
+  },
+  {
+   "NA": 0.3,
+   "grid": "dx=P/N=8.89nm",
+   "worst_rel_diff": 0.047974056901734646
+  },
+  {
+   "NA": 0.5,
+   "grid": "dx=P/(N-1)=9nm",
+   "worst_rel_diff": 0.0689429334111545
+  },
+  {
+   "NA": 0.5,
+   "grid": "dx=P/N=8.89nm",
+   "worst_rel_diff": 0.024118502704256025
+  },
+  {
+   "NA": 0.8,
+   "grid": "dx=P/(N-1)=9nm",
+   "worst_rel_diff": 0.07748924629468124
+  },
+  {
+   "NA": 0.8,
+   "grid": "dx=P/N=8.89nm",
+   "worst_rel_diff": 0.06104804954982238
+  },
+  {
+   "NA": 1.35,
+   "grid": "dx=P/(N-1)=9nm",
+   "worst_rel_diff": 0.2024443281184192
+  },
+  {
+   "NA": 1.35,
+   "grid": "dx=P/N=8.89nm",
+   "worst_rel_diff": 0.22407510161366911
+  }
+ ],
+ "pass_rule": "가장 낮은 NA에서 차이가 가장 작고 NA가 커질수록 커지면(벡터 효과) 독립 구현과 정합. NA 0.3에서 worst_rel_diff ≤ 1e-2 목표. 불일치면 원인(격자·정규화·경사 인자)을 기록",
+ "step": "B_independent",
+ "finished_utc": "2026-11-29T09:50:24.704781+00:00"
+}

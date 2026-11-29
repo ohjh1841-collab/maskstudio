@@ -1,0 +1,115 @@
+{
+ "cases": [
+  {
+   "pattern": "dense_squares",
+   "state": "before",
+   "iou_81": 0.7948717948717948,
+   "iou_161": 0.7441665267752224,
+   "iou_161_downsampled": 0.7291255752794215,
+   "peak_ratio_161_over_81": 1.018660022763515
+  },
+  {
+   "pattern": "dense_squares",
+   "state": "after",
+   "iou_81": 0.943042071197411,
+   "iou_161": 0.9147944749542353,
+   "iou_161_downsampled": 0.886084142394822,
+   "peak_ratio_161_over_81": 0.9766502906420326
+  },
+  {
+   "pattern": "cross",
+   "state": "before",
+   "iou_81": 0.6406712734452122,
+   "iou_161": 0.6276899144412756,
+   "iou_161_downsampled": 0.5972359328726555,
+   "peak_ratio_161_over_81": 0.9754122956459326
+  },
+  {
+   "pattern": "cross",
+   "state": "after",
+   "iou_81": 0.9064546304957904,
+   "iou_161": 0.8666351383305746,
+   "iou_161_downsampled": 0.8700092850510678,
+   "peak_ratio_161_over_81": 0.9740900783868358
+  },
+  {
+   "pattern": "line_space",
+   "state": "before",
+   "iou_81": 0.7525044195639363,
+   "iou_161": 0.7390771117583934,
+   "iou_161_downsampled": 0.7338086749851456,
+   "peak_ratio_161_over_81": 0.9496972480501219
+  },
+  {
+   "pattern": "line_space",
+   "state": "after",
+   "iou_81": 0.9200926462072959,
+   "iou_161": 0.8695841182437328,
+   "iou_161_downsampled": 0.8910947249007374,
+   "peak_ratio_161_over_81": 0.9474630584956465
+  },
+  {
+   "pattern": "l_corner",
+   "state": "before",
+   "iou_81": 0.8214689265536723,
+   "iou_161": 0.7916549196504088,
+   "iou_161_downsampled": 0.790304396843292,
+   "peak_ratio_161_over_81": 1.0245208130678736
+  },
+  {
+   "pattern": "l_corner",
+   "state": "after",
+   "iou_81": 0.9555555555555556,
+   "iou_161": 0.9246287475483329,
+   "iou_161_downsampled": 0.9246344206974129,
+   "peak_ratio_161_over_81": 1.0172465120264633
+  },
+  {
+   "pattern": "separated_squares",
+   "state": "before",
+   "iou_81": 0.7865961199294532,
+   "iou_161": 0.7775340061430452,
+   "iou_161_downsampled": 0.7865961199294532,
+   "peak_ratio_161_over_81": 1.0016915230798142
+  },
+  {
+   "pattern": "separated_squares",
+   "state": "after",
+   "iou_81": 0.946218487394958,
+   "iou_161": 0.9297297297297298,
+   "iou_161_downsampled": 0.9434276206322796,
+   "peak_ratio_161_over_81": 1.0014313198607987
+  }
+ ],
+ "max_abs_iou_change": 0.05070526809657239,
+ "ilt_gain_81": {
+  "dense_squares": {
+   "gain_81": 0.1481702763256162,
+   "gain_161": 0.17062794817901283,
+   "same_sign": true
+  },
+  "cross": {
+   "gain_81": 0.2657833570505782,
+   "gain_161": 0.23894522388929895,
+   "same_sign": true
+  },
+  "line_space": {
+   "gain_81": 0.1675882266433596,
+   "gain_161": 0.13050700648533942,
+   "same_sign": true
+  },
+  "l_corner": {
+   "gain_81": 0.13408662900188328,
+   "gain_161": 0.1329738278979241,
+   "same_sign": true
+  },
+  "separated_squares": {
+   "gain_81": 0.15962236746550473,
+   "gain_161": 0.15219572358668454,
+   "same_sign": true
+  }
+ },
+ "pass_rule": "모든 패턴에서 ILT 개선(gain)의 부호가 81·161 px에서 같으면 \"결론이 격자에 무관\"으로 판정",
+ "step": "C_convergence",
+ "finished_utc": "2026-11-29T09:45:59.603448+00:00"
+}

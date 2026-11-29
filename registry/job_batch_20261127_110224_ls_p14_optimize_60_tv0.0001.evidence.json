@@ -1,0 +1,283 @@
+{
+ "schema": "maskstudio-evidence/1",
+ "id": "job_batch_20261127_110224_ls_p14_optimize_60_tv0.0001",
+ "path": "maskstudio_jobs/job_batch_20261127_110224_ls_p14_optimize_60_tv0.0001/result",
+ "created_utc": "2026-11-29T09:55:51.293562+00:00",
+ "mode": "optimize",
+ "status": "executed",
+ "condition_key": "0d96f1034e3e35c04b06ca0d0b394002ca09c12544659c8bcd68331855a05913",
+ "inputs": {
+  "target_array_sha256": "2996c217733c081d98927481b3feda22110fcf581e3276de0c75614f758b5702",
+  "recorded_target_sha256": "946354de185d742bfbcaef698a6ad95fee32e185dbe7c7d32555e8d914a98de1"
+ },
+ "optics": {
+  "wavelength": 193.368,
+  "NA": 1.35,
+  "period": 720,
+  "source": "annular",
+  "sigma_in": 0.6,
+  "sigma_out": 0.8,
+  "source_samples": 31,
+  "focus": 0,
+  "reduction": 0.25,
+  "index": 1.44,
+  "mode": "vector",
+  "method": "abbe",
+  "normalization_intensity": 1
+ },
+ "config": {
+  "iterations": 60,
+  "learning_rate": 0.1,
+  "initial_softness": 0.15,
+  "doses": [
+   0.95,
+   1.0,
+   1.05
+  ],
+  "temperature": 0.03,
+  "binary_weight": 0.001,
+  "tv_weight": 0.0001,
+  "evaluate_every": 5,
+  "mask_thresholds": [
+   0.4,
+   0.45,
+   0.5,
+   0.55,
+   0.6
+  ],
+  "fixed_threshold": null,
+  "seed": 0
+ },
+ "threshold": 0.2845443785190582,
+ "code": {
+  "recorded_worker_sha256": "3071710798c4adaeca0742bf8b89269965af9ddf5f48c3dcacaf691f1814c0d6",
+  "recorded_source_hashes": {
+   "Mask.py": "fe600cb08b9e162cfa0b652c56a55ee30c9d4ab7c75785b7fb72949f6e5893ab",
+   "ImagingModel.py": "910b69c098fec1d14b296e9ccab8822d4bd53b43bc2b704e097cbe16e35c991f",
+   "Calculate2DAerialImage.py": "a51269f17f22162415e93cb804a4c19fb9a2d11cbed64108f5224be441be30e6"
+  },
+  "recorded_coordinate_adapter_sha256": "73da18fc69cb8834dd91e960f6ff1558af918da3f5bb84940bffcc0b1c8fab94",
+  "torch": "2.14.0",
+  "python": "3.11.16"
+ },
+ "files_sha256": {
+  "target.csv": "37ba08c64ba07dba3c6153144688edf39406c4c125b50d32c5e2b78cf731a51b",
+  "best_binary_mask.csv": "89c973607f7ea56b0e36286a491c5b58900f65f7e5219fa46bde408b1b0eef51",
+  "initial_aerial_raw.csv": "6d7e91482b2818885035b7fa1571b11f81bf920f722a64f66e1e57bebe5f8f14",
+  "best_aerial_raw.csv": "a15c173b7ae1531e8284543aaf31092abaf79e4a7a9cbf236775402afa07448f",
+  "summary.json": "c7ffd8c95f04de02f5fa359264b70f495a79e678750ceacc9a48b8c2c0f60689",
+  "settings.json": "96dba50130179a7d56c774c86efe38e3e9cb1887da971df1c820f8326335a60c"
+ },
+ "metrics": {
+  "after": [
+   {
+    "dose": 0.95,
+    "iou": 0.8684895833333334,
+    "missing": 94,
+    "extra": 108
+   },
+   {
+    "dose": 1.0,
+    "iou": 0.8739076154806492,
+    "missing": 28,
+    "extra": 174
+   },
+   {
+    "dose": 1.05,
+    "iou": 0.8599269183922046,
+    "missing": 16,
+    "extra": 214
+   }
+  ],
+  "before": [
+   {
+    "dose": 0.95,
+    "iou": 0.6981132075471698,
+    "missing": 318,
+    "extra": 162
+   },
+   {
+    "dose": 1.0,
+    "iou": 0.7095179233621756,
+    "missing": 280,
+    "extra": 190
+   },
+   {
+    "dose": 1.05,
+    "iou": 0.7327690447400241,
+    "missing": 216,
+    "extra": 226
+   }
+  ]
+ },
+ "recompute": {
+  "n": 6,
+  "all_match": true,
+  "checks": [
+   {
+    "state": "after",
+    "dose": 0.95,
+    "saved": {
+     "iou": 0.8684895833333334,
+     "missing": 94,
+     "extra": 108
+    },
+    "recomputed": {
+     "iou": 0.8684895833333334,
+     "missing": 94,
+     "extra": 108
+    },
+    "match": true
+   },
+   {
+    "state": "after",
+    "dose": 1.0,
+    "saved": {
+     "iou": 0.8739076154806492,
+     "missing": 28,
+     "extra": 174
+    },
+    "recomputed": {
+     "iou": 0.8739076154806492,
+     "missing": 28,
+     "extra": 174
+    },
+    "match": true
+   },
+   {
+    "state": "after",
+    "dose": 1.05,
+    "saved": {
+     "iou": 0.8599269183922046,
+     "missing": 16,
+     "extra": 214
+    },
+    "recomputed": {
+     "iou": 0.8599269183922046,
+     "missing": 16,
+     "extra": 214
+    },
+    "match": true
+   },
+   {
+    "state": "before",
+    "dose": 0.95,
+    "saved": {
+     "iou": 0.6981132075471698,
+     "missing": 318,
+     "extra": 162
+    },
+    "recomputed": {
+     "iou": 0.6981132075471698,
+     "missing": 318,
+     "extra": 162
+    },
+    "match": true
+   },
+   {
+    "state": "before",
+    "dose": 1.0,
+    "saved": {
+     "iou": 0.7095179233621756,
+     "missing": 280,
+     "extra": 190
+    },
+    "recomputed": {
+     "iou": 0.7095179233621756,
+     "missing": 280,
+     "extra": 190
+    },
+    "match": true
+   },
+   {
+    "state": "before",
+    "dose": 1.05,
+    "saved": {
+     "iou": 0.7327690447400241,
+     "missing": 216,
+     "extra": 226
+    },
+    "recomputed": {
+     "iou": 0.7327690447400241,
+     "missing": 216,
+     "extra": 226
+    },
+    "match": true
+   }
+  ]
+ },
+ "gates": {
+  "hashes_recorded": true,
+  "recompute_match": true,
+  "topology_recorded": true,
+  "theory_suite": true,
+  "uncertainty": null
+ },
+ "validation": {
+  "theory": {
+   "known_answer": true,
+   "rotation": true,
+   "translation": false,
+   "clear_field": 0.0,
+   "note": "투명 마스크·평행이동 불통과는 격자 가장자리 인공물(E_period_diagnosis)로 기록, 핵심 게이트에서는 제외"
+  },
+  "uncertainty": null
+ },
+ "topology": [
+  {
+   "state": "after",
+   "dose": 0.95,
+   "split": 0,
+   "merged": 0,
+   "lost": 0,
+   "extra": 0
+  },
+  {
+   "state": "after",
+   "dose": 1.0,
+   "split": 0,
+   "merged": 0,
+   "lost": 0,
+   "extra": 0
+  },
+  {
+   "state": "after",
+   "dose": 1.05,
+   "split": 0,
+   "merged": 0,
+   "lost": 0,
+   "extra": 0
+  },
+  {
+   "state": "before",
+   "dose": 0.95,
+   "split": 0,
+   "merged": 0,
+   "lost": 0,
+   "extra": 0
+  },
+  {
+   "state": "before",
+   "dose": 1.0,
+   "split": 0,
+   "merged": 0,
+   "lost": 0,
+   "extra": 0
+  },
+  {
+   "state": "before",
+   "dose": 1.05,
+   "split": 0,
+   "merged": 0,
+   "lost": 0,
+   "extra": 0
+  }
+ ],
+ "warnings": [
+  "몬테카를로 불확도 미수행 (기본 5패턴 ILT·경계 보정만 수행)"
+ ],
+ "review": {
+  "state": "draft",
+  "history": []
+ }
+}

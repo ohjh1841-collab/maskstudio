@@ -1,0 +1,418 @@
+{
+ "clear_field": {
+  "mean": 1.058386765362522,
+  "min": 0.9868154525756836,
+  "max": 1.4735432863235474,
+  "note": "투명 마스크 광도 (정규화 1 기대)"
+ },
+ "rotation_90": {
+  "max_abs_diff": 2.384185791015625e-07,
+  "rel": 3.2544063848849747e-07,
+  "note": "환형 조명은 90° 회전 대칭 → rot90(광도(M)) = 광도(rot90(M)) 기대"
+ },
+ "translation_9px": {
+  "max_abs_diff": 0.0007419036701321602,
+  "rel": 0.0010126962630790525,
+  "note": "주기 경계 → 평행 이동하면 광도도 그대로 이동 기대"
+ },
+ "known_answer": {
+  "n": 48,
+  "max_when_theory_zero": 0.009459486661514754,
+  "min_when_theory_nonzero": 0.016133695100783954,
+  "separated": true,
+  "rows": [
+   {
+    "orientation": "vertical",
+    "pitch_px": 8,
+    "source": "annular",
+    "pass_points": 0,
+    "theory_contrast": false,
+    "grating_modulation": 0.0026922544439755996
+   },
+   {
+    "orientation": "vertical",
+    "pitch_px": 8,
+    "source": "disk",
+    "pass_points": 0,
+    "theory_contrast": false,
+    "grating_modulation": 0.0008416584465193336
+   },
+   {
+    "orientation": "vertical",
+    "pitch_px": 8,
+    "source": "dipole_x",
+    "pass_points": 0,
+    "theory_contrast": false,
+    "grating_modulation": 0.00945944704430621
+   },
+   {
+    "orientation": "vertical",
+    "pitch_px": 8,
+    "source": "dipole_y",
+    "pass_points": 0,
+    "theory_contrast": false,
+    "grating_modulation": 0.0013145432654509336
+   },
+   {
+    "orientation": "vertical",
+    "pitch_px": 8,
+    "source": "quad",
+    "pass_points": 0,
+    "theory_contrast": false,
+    "grating_modulation": 0.0014257943545950647
+   },
+   {
+    "orientation": "vertical",
+    "pitch_px": 8,
+    "source": "quad45",
+    "pass_points": 0,
+    "theory_contrast": false,
+    "grating_modulation": 0.001228141214837636
+   },
+   {
+    "orientation": "vertical",
+    "pitch_px": 10,
+    "source": "annular",
+    "pass_points": 46,
+    "theory_contrast": true,
+    "grating_modulation": 0.3044420836342229
+   },
+   {
+    "orientation": "vertical",
+    "pitch_px": 10,
+    "source": "disk",
+    "pass_points": 2,
+    "theory_contrast": true,
+    "grating_modulation": 0.016133695100783954
+   },
+   {
+    "orientation": "vertical",
+    "pitch_px": 10,
+    "source": "dipole_x",
+    "pass_points": 26,
+    "theory_contrast": true,
+    "grating_modulation": 0.8659496123719399
+   },
+   {
+    "orientation": "vertical",
+    "pitch_px": 10,
+    "source": "dipole_y",
+    "pass_points": 0,
+    "theory_contrast": false,
+    "grating_modulation": 0.0013868385944197825
+   },
+   {
+    "orientation": "vertical",
+    "pitch_px": 10,
+    "source": "quad",
+    "pass_points": 32,
+    "theory_contrast": true,
+    "grating_modulation": 0.5772205663314831
+   },
+   {
+    "orientation": "vertical",
+    "pitch_px": 10,
+    "source": "quad45",
+    "pass_points": 0,
+    "theory_contrast": false,
+    "grating_modulation": 0.0013443460312904964
+   },
+   {
+    "orientation": "vertical",
+    "pitch_px": 16,
+    "source": "annular",
+    "pass_points": 146,
+    "theory_contrast": true,
+    "grating_modulation": 0.5893445293688785
+   },
+   {
+    "orientation": "vertical",
+    "pitch_px": 16,
+    "source": "disk",
+    "pass_points": 220,
+    "theory_contrast": true,
+    "grating_modulation": 0.6463275417450735
+   },
+   {
+    "orientation": "vertical",
+    "pitch_px": 16,
+    "source": "dipole_x",
+    "pass_points": 30,
+    "theory_contrast": true,
+    "grating_modulation": 0.8603658055539851
+   },
+   {
+    "orientation": "vertical",
+    "pitch_px": 16,
+    "source": "dipole_y",
+    "pass_points": 0,
+    "theory_contrast": false,
+    "grating_modulation": 0.0010496452308003889
+   },
+   {
+    "orientation": "vertical",
+    "pitch_px": 16,
+    "source": "quad",
+    "pass_points": 32,
+    "theory_contrast": true,
+    "grating_modulation": 0.48541499626649076
+   },
+   {
+    "orientation": "vertical",
+    "pitch_px": 16,
+    "source": "quad45",
+    "pass_points": 64,
+    "theory_contrast": true,
+    "grating_modulation": 0.6817434212636946
+   },
+   {
+    "orientation": "vertical",
+    "pitch_px": 27,
+    "source": "annular",
+    "pass_points": 188,
+    "theory_contrast": true,
+    "grating_modulation": 0.9155121940423369
+   },
+   {
+    "orientation": "vertical",
+    "pitch_px": 27,
+    "source": "disk",
+    "pass_points": 252,
+    "theory_contrast": true,
+    "grating_modulation": 1.1827285688589229
+   },
+   {
+    "orientation": "vertical",
+    "pitch_px": 27,
+    "source": "dipole_x",
+    "pass_points": 30,
+    "theory_contrast": true,
+    "grating_modulation": 0.8866264377792025
+   },
+   {
+    "orientation": "vertical",
+    "pitch_px": 27,
+    "source": "dipole_y",
+    "pass_points": 30,
+    "theory_contrast": true,
+    "grating_modulation": 1.0772777449820035
+   },
+   {
+    "orientation": "vertical",
+    "pitch_px": 27,
+    "source": "quad",
+    "pass_points": 64,
+    "theory_contrast": true,
+    "grating_modulation": 0.9780206447158206
+   },
+   {
+    "orientation": "vertical",
+    "pitch_px": 27,
+    "source": "quad45",
+    "pass_points": 64,
+    "theory_contrast": true,
+    "grating_modulation": 0.8548154644056861
+   },
+   {
+    "orientation": "horizontal",
+    "pitch_px": 8,
+    "source": "annular",
+    "pass_points": 0,
+    "theory_contrast": false,
+    "grating_modulation": 0.002692252234275209
+   },
+   {
+    "orientation": "horizontal",
+    "pitch_px": 8,
+    "source": "disk",
+    "pass_points": 0,
+    "theory_contrast": false,
+    "grating_modulation": 0.0008416264102459071
+   },
+   {
+    "orientation": "horizontal",
+    "pitch_px": 8,
+    "source": "dipole_x",
+    "pass_points": 0,
+    "theory_contrast": false,
+    "grating_modulation": 0.001314558927582704
+   },
+   {
+    "orientation": "horizontal",
+    "pitch_px": 8,
+    "source": "dipole_y",
+    "pass_points": 0,
+    "theory_contrast": false,
+    "grating_modulation": 0.009459486661514754
+   },
+   {
+    "orientation": "horizontal",
+    "pitch_px": 8,
+    "source": "quad",
+    "pass_points": 0,
+    "theory_contrast": false,
+    "grating_modulation": 0.0014257575522720312
+   },
+   {
+    "orientation": "horizontal",
+    "pitch_px": 8,
+    "source": "quad45",
+    "pass_points": 0,
+    "theory_contrast": false,
+    "grating_modulation": 0.001228128042331413
+   },
+   {
+    "orientation": "horizontal",
+    "pitch_px": 10,
+    "source": "annular",
+    "pass_points": 46,
+    "theory_contrast": true,
+    "grating_modulation": 0.30444206405678165
+   },
+   {
+    "orientation": "horizontal",
+    "pitch_px": 10,
+    "source": "disk",
+    "pass_points": 2,
+    "theory_contrast": true,
+    "grating_modulation": 0.01613372704526433
+   },
+   {
+    "orientation": "horizontal",
+    "pitch_px": 10,
+    "source": "dipole_x",
+    "pass_points": 0,
+    "theory_contrast": false,
+    "grating_modulation": 0.0013868018772426427
+   },
+   {
+    "orientation": "horizontal",
+    "pitch_px": 10,
+    "source": "dipole_y",
+    "pass_points": 26,
+    "theory_contrast": true,
+    "grating_modulation": 0.8659495594341582
+   },
+   {
+    "orientation": "horizontal",
+    "pitch_px": 10,
+    "source": "quad",
+    "pass_points": 32,
+    "theory_contrast": true,
+    "grating_modulation": 0.5772205169372007
+   },
+   {
+    "orientation": "horizontal",
+    "pitch_px": 10,
+    "source": "quad45",
+    "pass_points": 0,
+    "theory_contrast": false,
+    "grating_modulation": 0.0013443308191019962
+   },
+   {
+    "orientation": "horizontal",
+    "pitch_px": 16,
+    "source": "annular",
+    "pass_points": 146,
+    "theory_contrast": true,
+    "grating_modulation": 0.589344521044188
+   },
+   {
+    "orientation": "horizontal",
+    "pitch_px": 16,
+    "source": "disk",
+    "pass_points": 220,
+    "theory_contrast": true,
+    "grating_modulation": 0.6463275773721282
+   },
+   {
+    "orientation": "horizontal",
+    "pitch_px": 16,
+    "source": "dipole_x",
+    "pass_points": 0,
+    "theory_contrast": false,
+    "grating_modulation": 0.0010496516420300625
+   },
+   {
+    "orientation": "horizontal",
+    "pitch_px": 16,
+    "source": "dipole_y",
+    "pass_points": 30,
+    "theory_contrast": true,
+    "grating_modulation": 0.8603659248285598
+   },
+   {
+    "orientation": "horizontal",
+    "pitch_px": 16,
+    "source": "quad",
+    "pass_points": 32,
+    "theory_contrast": true,
+    "grating_modulation": 0.4854149883727057
+   },
+   {
+    "orientation": "horizontal",
+    "pitch_px": 16,
+    "source": "quad45",
+    "pass_points": 64,
+    "theory_contrast": true,
+    "grating_modulation": 0.6817434776798315
+   },
+   {
+    "orientation": "horizontal",
+    "pitch_px": 27,
+    "source": "annular",
+    "pass_points": 188,
+    "theory_contrast": true,
+    "grating_modulation": 0.9155122005665898
+   },
+   {
+    "orientation": "horizontal",
+    "pitch_px": 27,
+    "source": "disk",
+    "pass_points": 252,
+    "theory_contrast": true,
+    "grating_modulation": 1.1827285541105828
+   },
+   {
+    "orientation": "horizontal",
+    "pitch_px": 27,
+    "source": "dipole_x",
+    "pass_points": 30,
+    "theory_contrast": true,
+    "grating_modulation": 1.0772777580764459
+   },
+   {
+    "orientation": "horizontal",
+    "pitch_px": 27,
+    "source": "dipole_y",
+    "pass_points": 30,
+    "theory_contrast": true,
+    "grating_modulation": 0.886626453859765
+   },
+   {
+    "orientation": "horizontal",
+    "pitch_px": 27,
+    "source": "quad",
+    "pass_points": 64,
+    "theory_contrast": true,
+    "grating_modulation": 0.9780206470696292
+   },
+   {
+    "orientation": "horizontal",
+    "pitch_px": 27,
+    "source": "quad45",
+    "pass_points": 64,
+    "theory_contrast": true,
+    "grating_modulation": 0.8548154840388787
+   }
+  ]
+ },
+ "pass": {
+  "clear_field": 0.0,
+  "rotation": true,
+  "translation": false,
+  "known_answer": true
+ },
+ "step": "A_theory",
+ "finished_utc": "2026-11-29T09:45:55.122710+00:00"
+}

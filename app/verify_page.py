@@ -25,7 +25,10 @@ def render(app_dir):
     with st.expander('결과 폴더 위치', expanded=False):
         base = Path(st.text_input('report_* 폴더가 있는 위치', str(app_dir), key='verify_base')).expanduser()
     st.caption('읽기 전용 화면입니다. 이 화면은 계산을 하지 않고 lab/ 스크립트가 저장한 결과만 보여줍니다. 모든 결과는 시뮬레이션상 예측 출력입니다.')
-    tabs = st.tabs(['요약', '36회 실험', '공정성 · 최적 노광량', '초점 공정 윈도우', '조명 6종', '계산 검증'])
+    tabs = st.tabs(['증거 묶음 · 게이트', '모델 검증 (v12)', '요약', '36회 실험', '공정성 · 최적 노광량', '초점 공정 윈도우', '조명 6종', '계산 검증'])
+    with tabs[0]: _evidence(Path(app_dir))
+    with tabs[1]: _v12(Path(app_dir))
+    tabs = tabs[2:]
     with tabs[0]: _summary(base)
     with tabs[1]: _runs(base)
     with tabs[2]: _fair(base)
@@ -179,3 +182,115 @@ def _checks(base):
     st.caption('통과_조명점 = 0차와 1차 회절광이 함께 동공(|σ| ≤ 1) 안에 들어오는 조명점 수. 0이면 이론상 명암이 생길 수 없습니다. '
                '판정은 경계 이음매 영향을 피하려고 가운데 구간의 격자 주파수 성분으로 합니다. 1개뿐인 경우(원형 조명, 피치 10)는 약한 명암이 정상입니다. '
                '판정 문턱 0.01은 결과를 본 뒤 두 그룹 사이에 둔 값이며, 핵심은 두 그룹의 값이 겹치지 않는다는 점입니다.')
+
+
+# ---------------------------------------------------------------- v12: 증거 묶음 · 검증 게이트
+GATE_KO = dict(hashes_recorded='해시 기록', recompute_match='저장값 재계산 일치', topology_recorded='연결 상태 기록',
+               theory_suite='광학 이론 시험', uncertainty='불확도(몬테카를로)')
+
+
+def _badge(v):
+    return '✅ 통과' if v is True else ('❌ 실패' if v is False else '⬜ 미수행')
+
+
+def _evidence(app_dir):
+    import json
+    reg = app_dir.parent / 'registry'
+    files = sorted(reg.glob('*.evidence.json'))
+    if not files:
+        return _missing('registry/*.evidence.json', 'python app/evidence.py')
+    evs = [json.loads(p.read_text(encoding='utf-8')) for p in files]
+    st.markdown('실험마다 **입력·조건·코드·결과의 해시**와 **자동 검증 게이트**를 기록한 증거 묶음입니다. '
+                '게이트가 모두 통과해야 검토·승인 단계로 넘어갈 수 있습니다 (승인 흐름은 5단계에서 연결 예정).')
+    rows = []
+    for e in evs:
+        g = e.get('gates', {})
+        status = 'failed' if any(v is False for v in g.values()) else ('passed' if all(v is True for v in g.values()) else 'partial')
+        rows.append({'실험': e['id'], '방법': e.get('mode'), '게이트': {'passed': '✅ 모두 통과', 'partial': '⬜ 일부 미수행', 'failed': '❌ 실패'}[status],
+                     '재계산': f"{sum(c['match'] for c in e['recompute']['checks'])}/{e['recompute']['n']}", '경고': len(e.get('warnings', [])),
+                     '조건 키': e['condition_key'][:12], '검토': e.get('review', {}).get('state', 'draft')})
+    df = pd.DataFrame(rows)
+    c = st.columns(4)
+    c[0].metric('증거 묶음', len(evs)); c[1].metric('재계산 일치', f"{sum(e['recompute']['all_match'] for e in evs)} / {len(evs)}")
+    c[2].metric('게이트 모두 통과', int((df['게이트'] == '✅ 모두 통과').sum())); c[3].metric('비교 가능한 조건 그룹', df['조건 키'].nunique())
+    st.dataframe(df, hide_index=True, width='stretch')
+    pick = st.selectbox('자세히 볼 실험', [e['id'] for e in evs], key='ev_pick')
+    e = next(x for x in evs if x['id'] == pick)
+    a, b = st.columns(2)
+    with a:
+        st.write('**검증 게이트**')
+        for k, v in e['gates'].items():
+            st.write(f"{_badge(v)} · {GATE_KO.get(k, k)}")
+        for w in e.get('warnings', []):
+            st.warning(w)
+    with b:
+        st.write('**재현 기록 (SHA-256 앞 12자리)**')
+        st.write({k: v[:12] for k, v in e['files_sha256'].items()})
+        st.caption(f"torch {e['code'].get('torch')} · Python {e['code'].get('python')} · 조건 키 {e['condition_key'][:16]}")
+    u = (e.get('validation') or {}).get('uncertainty')
+    if u:
+        st.write(f"**불확도** 기준 IoU {u['iou_nominal']:.3f} → 몬테카를로 {u['iou_mean']:.3f} ± {u['iou_2sigma']:.3f} (2σ, {u['samples']}표본), 하위 5% {u['iou_p05']:.3f}")
+    st.divider(); st.write('**비교 허용 규칙** — 목표·광학 조건·임계값·노광량이 같을 때만 개선량과 순위를 표시합니다.')
+    x1, x2 = st.columns(2)
+    p1 = x1.selectbox('실험 A', [e['id'] for e in evs], key='cmp_a'); p2 = x2.selectbox('실험 B', [e['id'] for e in evs], index=min(1, len(evs) - 1), key='cmp_b')
+    A = next(x for x in evs if x['id'] == p1); B = next(x for x in evs if x['id'] == p2)
+    if A['condition_key'] == B['condition_key']:
+        na = next(r['iou'] for r in A['metrics']['after'] if abs(r['dose'] - 1) < 1e-9); nb = next(r['iou'] for r in B['metrics']['after'] if abs(r['dose'] - 1) < 1e-9)
+        st.success(f'같은 조건 → 비교 허용: 기준 노광량 IoU A {na:.4f} vs B {nb:.4f} (차이 {na - nb:+.4f})')
+    else:
+        st.error('조건이 달라 비교하지 않습니다 (목표·광학·임계값·노광량 중 하나 이상이 다름).')
+
+
+def _jload(p):
+    import json
+    return json.loads(p.read_text(encoding='utf-8')) if p.is_file() else None
+
+
+def _v12(app_dir):
+    R = app_dir / 'validation' / 'results'
+    A, B, C, E, F = (_jload(R / f) for f in ('A_theory.json', 'B_independent.json', 'C_convergence.json', 'E_period_diagnosis.json', 'F_sensitivity_mc.json'))
+    if not any((A, B, C, F)):
+        return _missing('app/validation/results/*.json', 'python app/validation/suite.py')
+    rep = app_dir / 'validation' / 'VALIDATION_REPORT.md'
+    st.caption('2026-11-29 Mac에서 실행한 검증 묶음(app/validation/suite.py)의 저장 결과입니다. 불통과 항목도 그대로 표시합니다.')
+    if A:
+        st.subheader('1. 광학 이론 시험')
+        p = A['pass']; ka = A['known_answer']
+        c = st.columns(4)
+        c[0].metric('회절 이론 정답', f"{ka['n']}건", '분리됨' if ka['separated'] else '겹침')
+        c[1].metric('90° 회전 대칭 상대오차', f"{A['rotation_90']['rel']:.1e}", '통과' if p['rotation'] else '불통과')
+        c[2].metric('평행 이동 상대오차', f"{A['translation_9px']['rel']:.1e}", '통과' if p['translation'] else '불통과 (기준 1e-4)', delta_color='normal' if p['translation'] else 'inverse')
+        c[3].metric('투명 마스크 광도 범위', f"{A['clear_field']['min']:.3f}~{A['clear_field']['max']:.3f}", '균일' if p['clear_field'] else '가장자리 인공물', delta_color='normal' if p['clear_field'] else 'inverse')
+        if E:
+            st.caption('원인 진단: 주기 720 nm와 729 nm 모두 같은 비균일 → 주기 설정 문제 아님. 최대값은 격자 모서리·가장자리 1~2화소에 국한 (TorchLitho 2DPixel 처리 인공물로 판단).')
+    if B:
+        st.subheader('2. 독립 계산기 교차 검증 (numpy 스칼라 Abbe vs TorchLitho)')
+        df = pd.DataFrame(B['cases'])
+        sm = df.groupby(['NA', 'grid']).agg(최대_상대차=('rel_diff', 'max'), 최소_상관계수=('corr', 'min'), 배율=('best_scale', 'mean')).reset_index()
+        st.dataframe(sm, hide_index=True, width='stretch')
+        st.caption(B.get('note', '') + ' · 판정: 형상 상관 0.999 이상으로 일치, 크기 1~3%·국소 최대 5% 차이는 원인 미규명(정규화·화소 스펙트럼·조명 표본 가중 후보).')
+    if C:
+        st.subheader('3. 격자 수렴 (81 px → 161 px)')
+        g = pd.DataFrame([dict(패턴=k, 개선_81px=v['gain_81'], 개선_161px=v['gain_161'], 같은_방향=v['same_sign']) for k, v in C['ilt_gain_81'].items()])
+        st.dataframe(g, hide_index=True, width='stretch')
+        st.caption(f"IoU 최대 변화 {C['max_abs_iou_change']:.3f} · ILT 개선 방향은 모든 패턴에서 격자와 무관")
+    if F:
+        st.subheader('4. 불확도 · 민감도')
+        mc = pd.DataFrame([dict(패턴=x['pattern'], 상태={'before': '보정 없음', 'after_edge': '경계 보정', 'after_optimize': '픽셀 ILT'}[x['state']],
+                                기준=x['iou_nominal'], 평균=x['iou_mean'], 하한=x['iou_mean'] - 2 * x['iou_std'], 상한=x['iou_mean'] + 2 * x['iou_std']) for x in F['mc']])
+        base = {'mark': {'type': 'point', 'filled': True, 'size': 70}, 'encoding': {'x': {'field': '상태', 'type': 'nominal', 'title': None, 'sort': ['보정 없음', '경계 보정', '픽셀 ILT']},
+                'y': {'field': '평균', 'type': 'quantitative', 'title': 'IoU (평균 ± 2σ)', 'scale': {'domain': [0.4, 1.0]}}, 'color': {'field': '상태', 'type': 'nominal', 'legend': None}}}
+        spec = {'facet': {'field': '패턴', 'type': 'nominal', 'title': None}, 'columns': 5,
+                'spec': {'layer': [{'mark': {'type': 'rule', 'strokeWidth': 2}, 'encoding': {'x': base['encoding']['x'], 'y': {'field': '하한', 'type': 'quantitative', 'scale': {'domain': [0.4, 1.0]}}, 'y2': {'field': '상한'}, 'color': base['encoding']['color']}}, base],
+                         'width': 120, 'height': 200}}
+        st.vega_lite_chart(mc, spec)
+        sig = pd.DataFrame([dict(패턴=k, 평균_개선=v['mean_gain'], 개선된_표본_비율=v['frac_samples_improved'], 유의=v['significant']) for k, v in F['ilt_significance'].items()])
+        st.dataframe(sig, hide_index=True, width='stretch')
+        sens = pd.DataFrame(F['sensitivity']); sens['최대_하락'] = sens[['iou_low', 'iou_high']].rsub(sens['iou_nominal'], axis=0).max(axis=1)
+        tbl = sens.assign(상태=sens['state'].str.replace('after_', '')).pivot_table(index='상태', columns='factor', values='최대_하락', aggfunc='mean')
+        tbl = tbl.rename(columns=dict(dose='노광량 ±5%', focus='초점 ±60 nm', ds='조명 σ ±0.02', tf='임계값 ±5%', bias='마스크 경계 ±2 nm'))
+        st.write('**요인별 IoU 최대 하락 (패턴 평균, 한 번에 한 요인)**'); st.dataframe(tbl.round(3), width='stretch')
+        st.caption(F.get('note', ''))
+    if rep.is_file():
+        with st.expander('검증 결과 요약 문서 (VALIDATION_REPORT.md)'):
+            st.markdown(rep.read_text(encoding='utf-8'))

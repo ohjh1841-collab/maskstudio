@@ -4,3 +4,7 @@ __pycache__/
 app/installation.json
 app/exposure/active.json
 ImagingModel.csv.ignore
+_backup/
+_suite_v1_backup.py
+app/validation/results_stdout*.txt
+app/validation/results/_run_log.json
