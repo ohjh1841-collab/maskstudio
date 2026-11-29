@@ -1,0 +1,56 @@
+{
+  "app_version": "05.0",
+  "coordinate_version": "pixel_spectrum_yx_to_xy_v1",
+  "baseline_metrics": [
+    {
+      "dose": 0.95,
+      "iou": 0.7672634271099744,
+      "missing": 330,
+      "extra": 34
+    },
+    {
+      "dose": 1.0,
+      "iou": 0.7589616810877626,
+      "missing": 302,
+      "extra": 88
+    },
+    {
+      "dose": 1.05,
+      "iou": 0.7948717948717948,
+      "missing": 228,
+      "extra": 108
+    }
+  ],
+  "mask_changed_pixels": 816,
+  "candidate": "iter_60_t_0.50",
+  "iteration": 60,
+  "mask_threshold": 0.5,
+  "fixed_resist_threshold": 0.3427935242652893,
+  "mode": "optimize",
+  "stopped": false,
+  "completed_iteration": 60,
+  "metrics": [
+    {
+      "dose": 0.95,
+      "iou": 0.9084967320261438,
+      "missing": 140,
+      "extra": 0
+    },
+    {
+      "dose": 1.0,
+      "iou": 0.9327296248382924,
+      "missing": 88,
+      "extra": 16
+    },
+    {
+      "dose": 1.05,
+      "iou": 0.9204406364749081,
+      "missing": 26,
+      "extra": 104
+    }
+  ],
+  "simulator_calls": 129,
+  "elapsed_seconds": 23.409651167108677,
+  "selection": "maximum worst-dose IoU, then nominal IoU; initial binary included",
+  "limitation": "Dose sensitivity experiment, not a calibrated process window or manufacturing qualification."
+}

@@ -1,0 +1,31 @@
+MASK STUDIO 07 — Earlier homepage reference study retained
+See REFERENCE_IMPLEMENTATION_NOTES.txt for the current revision.
+
+Reference pages reviewed through public web retrieval, 2026-10-17 KST:
+https://www.apple.com/macbook-pro/
+https://linear.app/
+https://linear.app/now/behind-the-latest-design-refresh
+https://stripe.com/
+https://resend.com/
+https://www.asml.com/en/technology/lithography-principles
+https://www.asml.com/en/products/computational-lithography
+https://lusion.co/
+https://activetheory.net/ (mostly JS; limited text retrieval)
+https://www.awwwards.com/inspiration/scroll-triggered-typography-navigation-minimal-wim (discovery reference; full retrieval unavailable)
+
+Interpretation and original implementation:
+- A large primary object and a short opening message, with a single primary action.
+- A separate entry experience before the detailed research workspace.
+- Natural scrolling through input / simulate / design chapters.
+- Original Canvas2D illustration with projected layers, light sweeps and pointer parallax.
+- Sticky process illustration and progressive disclosure of technical settings.
+- No copied brand graphics, logos, animation code, or third-party marketing metrics.
+- The animation is an explanatory diagram, NOT a real optical computation or optimized result.
+
+Technical primary references:
+https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API
+https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion
+
+Motion stops when the document is hidden and is drawn only for visible canvases.
+The OS reduced-motion setting and a pause button are respected.
+No wheel interception, autoplay audio, remote font, video download, or external JavaScript dependency.

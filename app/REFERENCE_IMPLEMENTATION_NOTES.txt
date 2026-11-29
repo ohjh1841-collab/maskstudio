@@ -1,0 +1,28 @@
+MASK STUDIO 07 — Design and motion notes
+
+Reference supplied by the user:
+KakaoTalk_20261017_021919952.mp4 (59.57 s recording of the reference reel)
+https://github.com/okdalto/CNN-visualization
+Reviewed reference repository revision 99010a7681264e72a6e556215d89548c138ef63f.
+The video shows spatial grids, depth, sequential activation and rearrangement of arrays.
+Our replay is an independently authored Canvas2D projection of a mask-value lattice.
+No CNN classification, convolution feature maps, Processing source, weights or video assets are distributed.
+The mask trajectory uses actual saved optimization snapshots, not learned digit recognition.
+
+Website references consulted:
+https://www.skhynix.com/
+https://product.skhynix.com/
+https://www.asml.com/en
+Official page text and information hierarchy were reviewed. JavaScript-heavy pages did not
+provide a full visual capture. No claim is made that their complete motion systems were inspected.
+Brand assets and layouts were not copied. The local design uses its own warm-white,
+graphite, sage and vermilion palette, large type, restrained reveals and layered mask diagram.
+
+Page hierarchy:
+Home: conceptual animation and editorial introduction; no result morph.
+Design intake: presets or upload; one primary action; secondary controls progressively disclosed.
+Job stage: real masks, live saved-stage updates and completed replay; compact completion metrics.
+Analysis: detailed four-panel comparison, errors, dose sensitivity, training and exports.
+
+Accessibility: keyboard controls, explicit labels, reduced-motion preference, pause/scrub,
+no wheel hijacking, responsive layout, fully offline bundled font under included license.

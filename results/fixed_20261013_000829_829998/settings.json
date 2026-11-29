@@ -1,0 +1,45 @@
+{
+  "config": {
+    "iterations": 40,
+    "learning_rate": 0.04,
+    "doses": [
+      0.95,
+      1.0,
+      1.05
+    ],
+    "temperature": 0.03,
+    "binary_weight": 0.001,
+    "tv_weight": 0.0001,
+    "evaluate_every": 5,
+    "mask_thresholds": [
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6
+    ],
+    "fixed_threshold": null,
+    "seed": 0
+  },
+  "threshold": 0.4824844300746918,
+  "inputs": {
+    "target_sha256": "c461fa2a924637d4186f97f62e0c824679b9554d18223ee3f93593e73bb5e623"
+  },
+  "torch": "2.14.0",
+  "python": "3.11.16",
+  "optics": {
+    "wavelength": 193.368,
+    "NA": 1.35,
+    "period": 720,
+    "source": "annular",
+    "sigma_in": 0.6,
+    "sigma_out": 0.8,
+    "source_samples": 31,
+    "focus": 0,
+    "reduction": 0.25,
+    "index": 1.44,
+    "mode": "vector",
+    "method": "abbe",
+    "normalization_intensity": 1
+  }
+}

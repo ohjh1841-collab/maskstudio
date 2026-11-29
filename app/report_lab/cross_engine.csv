@@ -1,0 +1,7 @@
+﻿folder,mask,max_abs_ms_vs_expo,max_abs_ms_vs_saved,max_abs_expo_vs_saved,intensity_max
+job_batch_20261127_104330_dense_squares_optimize_60_tv0.0001,target,0.0,0.0,0.0,0.5901938676834106
+job_batch_20261127_104330_dense_squares_optimize_60_tv0.0001,mask,0.0,0.0,0.0,0.6315209865570068
+job_batch_20261127_104358_cross_optimize_60_tv0.0001,target,0.0,0.0,0.0,0.9669629335403442
+job_batch_20261127_104358_cross_optimize_60_tv0.0001,mask,0.0,0.0,0.0,0.9011393785476685
+job_batch_20261127_104424_line_space_optimize_60_tv0.0001,target,0.0,0.0,0.0,0.8336918354034424
+job_batch_20261127_104424_line_space_optimize_60_tv0.0001,mask,0.0,0.0,0.0,0.7901932597160339

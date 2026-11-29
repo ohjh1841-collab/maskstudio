@@ -1,0 +1,59 @@
+{
+  "algorithm": "edge_strip_greedy_v1",
+  "edge_strip_max_length_px": 8,
+  "edge_candidate_budget": 60,
+  "app_version": "05.0",
+  "coordinate_version": "pixel_spectrum_yx_to_xy_v1",
+  "baseline_metrics": [
+    {
+      "dose": 0.95,
+      "iou": 0.7616345062429057,
+      "missing": 198,
+      "extra": 12
+    },
+    {
+      "dose": 1.0,
+      "iou": 0.8214689265536723,
+      "missing": 142,
+      "extra": 16
+    },
+    {
+      "dose": 1.05,
+      "iou": 0.8409854423292273,
+      "missing": 118,
+      "extra": 24
+    }
+  ],
+  "mask_changed_pixels": 84,
+  "candidate": "edge_eval_058",
+  "iteration": 58,
+  "mask_threshold": null,
+  "fixed_resist_threshold": 0.36630117893218994,
+  "mode": "edge",
+  "stopped": false,
+  "completed_iteration": 60,
+  "metrics": [
+    {
+      "dose": 0.95,
+      "iou": 0.8270762229806599,
+      "missing": 142,
+      "extra": 10
+    },
+    {
+      "dose": 1.0,
+      "iou": 0.8730512249443207,
+      "missing": 85,
+      "extra": 29
+    },
+    {
+      "dose": 1.05,
+      "iou": 0.8842337375964718,
+      "missing": 67,
+      "extra": 38
+    }
+  ],
+  "simulator_calls": 63,
+  "elapsed_seconds": 7.924333165981807,
+  "selection": "research greedy boundary-strip baseline; maximum worst-dose IoU then nominal IoU; initial binary included",
+  "limitation": "Dose sensitivity experiment, not a calibrated process window or manufacturing qualification."
+}

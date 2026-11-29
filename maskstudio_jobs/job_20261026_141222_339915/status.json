@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "iteration": 60,
+  "iterations": 60,
+  "started": 1792991542.6022022,
+  "mode": "optimize",
+  "result": "/Users/jinhyeok/Documents/Capstone/TorchLitho/maskstudio_jobs/job_20261026_141222_339915/result",
+  "worker_pid": 55536,
+  "finished": 1792991577.207102
+}

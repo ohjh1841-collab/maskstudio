@@ -1,0 +1,58 @@
+{
+  "evaluation_contract_sha256": "fdd81ec67de6240e9153f76a6c54513745830d578c0bd071462a912a08d91612",
+  "app_version": "05.0",
+  "coordinate_version": "pixel_spectrum_yx_to_xy_v1",
+  "worker_sha256": "0a9d5a94cdc149d82e1e74bf024b6ef43941bad0c08530638287e5300ff1fdc9",
+  "source_hashes": {
+    "Mask.py": "fe600cb08b9e162cfa0b652c56a55ee30c9d4ab7c75785b7fb72949f6e5893ab",
+    "ImagingModel.py": "910b69c098fec1d14b296e9ccab8822d4bd53b43bc2b704e097cbe16e35c991f",
+    "Calculate2DAerialImage.py": "a51269f17f22162415e93cb804a4c19fb9a2d11cbed64108f5224be441be30e6"
+  },
+  "coordinate_adapter_sha256": "73da18fc69cb8834dd91e960f6ff1558af918da3f5bb84940bffcc0b1c8fab94",
+  "config": {
+    "iterations": 120,
+    "learning_rate": 0.1,
+    "initial_softness": 0.15,
+    "doses": [
+      0.95,
+      1.0,
+      1.05
+    ],
+    "temperature": 0.03,
+    "binary_weight": 0.001,
+    "tv_weight": 0.0001,
+    "evaluate_every": 5,
+    "mask_thresholds": [
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6
+    ],
+    "fixed_threshold": null,
+    "seed": 0
+  },
+  "mode": "edge",
+  "threshold": 0.4168459177017212,
+  "inputs": {
+    "target_sha256": "a5eebec8f8a840f7ea785d512251619e31578fe25d3734451243986f389e2dc1",
+    "target_array_sha256": "ca8c36a0088b58e738a96b087d81802bebfe34064aa9ffbb23256e08e6b5876d"
+  },
+  "torch": "2.14.0",
+  "python": "3.11.16",
+  "optics": {
+    "wavelength": 193.368,
+    "NA": 1.35,
+    "period": 720,
+    "source": "annular",
+    "sigma_in": 0.6,
+    "sigma_out": 0.8,
+    "source_samples": 31,
+    "focus": 0,
+    "reduction": 0.25,
+    "index": 1.44,
+    "mode": "vector",
+    "method": "abbe",
+    "normalization_intensity": 1
+  }
+}

@@ -1,0 +1,77 @@
+좌표 규약: pixel_spectrum_yx_to_xy_v1
+/opt/miniconda3/envs/torchlitho/lib/python3.11/site-packages/torch/functional.py:504: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /Users/runner/work/pytorch/pytorch/aten/src/ATen/native/TensorShape.cpp:4223.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+/Users/jinhyeok/Documents/Capstone/TorchLitho/src/models/litho/../litho/functions/Calculate2DAerialImage.py:103: UserWarning: Casting complex values to real discards the imaginary part (Triggered internally at /Users/runner/work/pytorch/pytorch/aten/src/ATen/native/Copy.cpp:308.)
+  obliqueRaysMatrix[:, 0] = PolarizedX[j] * m0xx + PolarizedY[j] * m0yx
+고정 임계값: 0.2950969338417053 저장 폴더: /Users/jinhyeok/Documents/Capstone/TorchLitho/maskstudio_jobs/job_20261026_141222_339915/result
+반복 00 | loss=0.059092 | 최선 이진 nominal=0.7949, worst=0.7528
+반복 05 | loss=0.026695 | 최선 이진 nominal=0.7949, worst=0.7528
+반복 10 | loss=0.023870 | 최선 이진 nominal=0.7949, worst=0.7528
+반복 15 | loss=0.021209 | 최선 이진 nominal=0.7949, worst=0.7528
+반복 20 | loss=0.018556 | 최선 이진 nominal=0.7949, worst=0.7528
+반복 25 | loss=0.017999 | 최선 이진 nominal=0.7922, worst=0.7607
+반복 30 | loss=0.016590 | 최선 이진 nominal=0.8291, worst=0.7949
+반복 35 | loss=0.016083 | 최선 이진 nominal=0.9068, worst=0.8764
+반복 40 | loss=0.015538 | 최선 이진 nominal=0.9430, worst=0.9241
+반복 45 | loss=0.015186 | 최선 이진 nominal=0.9430, worst=0.9241
+반복 50 | loss=0.014945 | 최선 이진 nominal=0.9430, worst=0.9241
+반복 55 | loss=0.014711 | 최선 이진 nominal=0.9430, worst=0.9241
+반복 60 | loss=0.014570 | 최선 이진 nominal=0.9430, worst=0.9241
+{
+  "app_version": "05.0",
+  "coordinate_version": "pixel_spectrum_yx_to_xy_v1",
+  "baseline_metrics": [
+    {
+      "dose": 0.95,
+      "iou": 0.7527942143326759,
+      "missing": 376,
+      "extra": 0
+    },
+    {
+      "dose": 1.0,
+      "iou": 0.7948717948717948,
+      "missing": 312,
+      "extra": 0
+    },
+    {
+      "dose": 1.05,
+      "iou": 0.817351598173516,
+      "missing": 268,
+      "extra": 12
+    }
+  ],
+  "mask_changed_pixels": 888,
+  "candidate": "iter_40_t_0.40",
+  "iteration": 40,
+  "mask_threshold": 0.4,
+  "fixed_resist_threshold": 0.2950969338417053,
+  "mode": "optimize",
+  "stopped": false,
+  "completed_iteration": 60,
+  "metrics": [
+    {
+      "dose": 0.95,
+      "iou": 0.9241334205362982,
+      "missing": 108,
+      "extra": 8
+    },
+    {
+      "dose": 1.0,
+      "iou": 0.943042071197411,
+      "missing": 64,
+      "extra": 24
+    },
+    {
+      "dose": 1.05,
+      "iou": 0.9277258566978193,
+      "missing": 32,
+      "extra": 84
+    }
+  ],
+  "simulator_calls": 129,
+  "elapsed_seconds": 28.04538575001061,
+  "selection": "maximum worst-dose IoU, then nominal IoU; initial binary included",
+  "limitation": "Dose sensitivity experiment, not a calibrated process window or manufacturing qualification."
+}
+완료. 결과 폴더: /Users/jinhyeok/Documents/Capstone/TorchLitho/maskstudio_jobs/job_20261026_141222_339915/result
+MASKSTUDIO_RESULT=/Users/jinhyeok/Documents/Capstone/TorchLitho/maskstudio_jobs/job_20261026_141222_339915/result

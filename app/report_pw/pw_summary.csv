@@ -1,0 +1,36 @@
+﻿folder,pattern,mode,source,polarization,iterations,tv_weight,pw_cells_before,pw_cells_after,pw_cells_total,dof_at_dose1_before_nm,dof_at_dose1_after_nm,min_iou_window_before,min_iou_window_after
+job_batch_20261127_104330_dense_squares_optimize_60_tv0.0001,밀집 사각형,optimize,annular,t_pol,60,0.0001,64,130,287,60,180,0.6423,0.8501
+job_batch_20261127_104358_cross_optimize_60_tv0.0001,십자형,optimize,annular,t_pol,60,0.0001,0,261,287,0,180,0.5065,0.8567
+job_batch_20261127_104424_line_space_optimize_60_tv0.0001,선·공간,optimize,annular,t_pol,60,0.0001,0,75,287,0,120,0.6649,0.8693
+job_batch_20261127_104451_l_corner_optimize_60_tv0.0001,L자 코너,optimize,annular,t_pol,60,0.0001,0,88,287,0,0,0.6967,0.8475
+job_batch_20261127_104518_separated_squares_optimize_60_tv0.0001,분리 사각형,optimize,annular,t_pol,60,0.0001,150,265,287,120,180,0.6966,0.9295
+job_batch_20261127_104606_dense_squares_edge_60_tv0.0001,밀집 사각형,edge,annular,t_pol,60,0.0001,64,30,287,60,0,0.6423,0.6953
+job_batch_20261127_104620_cross_edge_60_tv0.0001,십자형,edge,annular,t_pol,60,0.0001,0,22,287,0,0,0.5065,0.5833
+job_batch_20261127_104632_line_space_edge_60_tv0.0001,선·공간,edge,annular,t_pol,60,0.0001,0,26,287,0,60,0.6649,0.7017
+job_batch_20261127_104643_l_corner_edge_60_tv0.0001,L자 코너,edge,annular,t_pol,60,0.0001,0,3,287,0,0,0.6967,0.7729
+job_batch_20261127_104653_separated_squares_edge_60_tv0.0001,분리 사각형,edge,annular,t_pol,60,0.0001,150,180,287,120,120,0.6966,0.7628
+job_batch_20261127_104706_dense_squares_optimize_20_tv0.0001,밀집 사각형,optimize,annular,t_pol,20,0.0001,64,64,287,60,60,0.6423,0.6423
+job_batch_20261127_104722_dense_squares_optimize_120_tv0.0001,밀집 사각형,optimize,annular,t_pol,120,0.0001,64,130,287,60,180,0.6423,0.8501
+job_batch_20261127_104815_dense_squares_optimize_60_tv0.003,밀집 사각형,optimize,annular,t_pol,60,0.003,64,130,287,60,180,0.6423,0.8501
+job_batch_20261127_104842_dense_squares_optimize_60_tv0.01,밀집 사각형,optimize,annular,t_pol,60,0.01,64,87,287,60,180,0.6423,0.8554
+job_batch_20261127_110044_line_end_optimize_60_tv0.0001,line_end,optimize,annular,t_pol,60,0.0001,0,26,287,0,0,0.6991,0.8287
+job_batch_20261127_110111_line_end_edge_60_tv0.0001,line_end,edge,annular,t_pol,60,0.0001,0,0,287,0,0,0.6991,0.7562
+job_batch_20261127_110121_complex_optimize_60_tv0.0001,complex,optimize,annular,t_pol,60,0.0001,0,0,287,0,0,0.6502,0.8668
+job_batch_20261127_110148_complex_edge_60_tv0.0001,complex,edge,annular,t_pol,60,0.0001,0,0,287,0,0,0.6502,0.6843
+job_batch_20261127_110158_ls_p12_optimize_60_tv0.0001,ls_p12,optimize,annular,t_pol,60,0.0001,0,2,287,0,0,0.6515,0.8293
+job_batch_20261127_110224_ls_p14_optimize_60_tv0.0001,ls_p14,optimize,annular,t_pol,60,0.0001,0,0,287,0,0,0.6909,0.8599
+job_batch_20261127_110251_ls_p16_optimize_60_tv0.0001,ls_p16,optimize,annular,t_pol,60,0.0001,0,19,287,0,0,0.6929,0.8941
+job_batch_20261127_110318_ls_p18_optimize_60_tv0.0001,ls_p18,optimize,annular,t_pol,60,0.0001,0,50,287,0,120,0.718,0.9085
+job_batch_20261127_110344_ls_p20_optimize_60_tv0.0001,ls_p20,optimize,annular,t_pol,60,0.0001,0,94,287,0,180,0.7242,0.8471
+job_batch_20261127_110411_ls_p24_optimize_60_tv0.0001,ls_p24,optimize,annular,t_pol,60,0.0001,24,116,287,60,180,0.7375,0.8813
+job_batch_20261127_110437_dense_squares_edge_120_tv0.0001,밀집 사각형,edge,annular,t_pol,120,0.0001,64,0,287,60,0,0.6423,0.7163
+job_batch_20261127_110455_cross_edge_120_tv0.0001,십자형,edge,annular,t_pol,120,0.0001,0,24,287,0,0,0.5065,0.6067
+job_batch_20261127_110512_line_space_edge_120_tv0.0001,선·공간,edge,annular,t_pol,120,0.0001,0,44,287,0,120,0.6649,0.7154
+job_batch_20261127_110530_l_corner_edge_120_tv0.0001,L자 코너,edge,annular,t_pol,120,0.0001,0,17,287,0,0,0.6967,0.795
+job_batch_20261127_110548_separated_squares_edge_120_tv0.0001,분리 사각형,edge,annular,t_pol,120,0.0001,150,209,287,120,180,0.6966,0.7848
+job_batch_20261127_110606_l_corner_optimize_60_tv0.003,L자 코너,optimize,annular,t_pol,60,0.003,0,79,287,0,0,0.6967,0.8511
+job_batch_20261127_110633_l_corner_optimize_60_tv0.01,L자 코너,optimize,annular,t_pol,60,0.01,0,82,287,0,0,0.6967,0.8455
+job_batch_20261127_111535_line_end_optimize_60_tv0.003,line_end,optimize,annular,t_pol,60,0.003,0,13,287,0,0,0.6991,0.8225
+job_batch_20261127_111602_line_end_optimize_60_tv0.01,line_end,optimize,annular,t_pol,60,0.01,0,11,287,0,0,0.6991,0.8441
+job_batch_20261127_111628_complex_optimize_60_tv0.003,complex,optimize,annular,t_pol,60,0.003,0,0,287,0,0,0.6502,0.8474
+job_batch_20261127_111655_complex_optimize_60_tv0.01,complex,optimize,annular,t_pol,60,0.01,0,0,287,0,0,0.6502,0.8488

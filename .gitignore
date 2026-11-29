@@ -1,0 +1,6 @@
+__pycache__/
+.DS_Store
+.streamlit/secrets.toml
+app/installation.json
+app/exposure/active.json
+ImagingModel.csv.ignore
