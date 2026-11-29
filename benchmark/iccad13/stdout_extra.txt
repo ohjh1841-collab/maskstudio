@@ -1,0 +1,11 @@
+[test1] simpleilt_60 L2 45508 · PVBand 55508 · EPE 5
+[test2] simpleilt_60 L2 33813 · PVBand 41876 · EPE 0
+[test3] simpleilt_60 L2 73496 · PVBand 90037 · EPE 33
+[test4] simpleilt_60 L2 16536 · PVBand 25010 · EPE 0
+[test5] simpleilt_60 L2 37953 · PVBand 57449 · EPE 3
+[test6] simpleilt_60 L2 36997 · PVBand 51573 · EPE 0
+[test7] simpleilt_60 L2 29441 · PVBand 46039 · EPE 0
+[test8] simpleilt_60 L2 16295 · PVBand 23594 · EPE 0
+[test9] simpleilt_60 L2 46272 · PVBand 64662 · EPE 2
+[test10] simpleilt_60 L2 10495 · PVBand 18850 · EPE 0
+exit=0

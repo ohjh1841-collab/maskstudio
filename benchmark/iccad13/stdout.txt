@@ -1,0 +1,45 @@
+[test1] none             L2   117284 · PVBand    49857 · EPE  85 ·    8.8s
+[test1] simpleilt_20     L2    51493 · PVBand    54551 · EPE  11 ·   12.1s
+[test1] maskstudio_20    L2    68989 · PVBand    54724 · EPE  37 ·   14.0s
+[test1] maskstudio_60    L2    47167 · PVBand    53568 · EPE   6 ·   24.1s
+[test2] none             L2    99828 · PVBand    42594 · EPE  73 ·    7.9s
+[test2] simpleilt_20     L2    39428 · PVBand    47514 · EPE   9 ·   11.1s
+[test2] maskstudio_20    L2    51629 · PVBand    42845 · EPE  18 ·   13.7s
+[test2] maskstudio_60    L2    38184 · PVBand    44967 · EPE   2 ·   24.3s
+[test3] none             L2   160135 · PVBand    42187 · EPE 120 ·    8.0s
+[test3] simpleilt_20     L2    85992 · PVBand    82001 · EPE  52 ·   10.9s
+[test3] maskstudio_20    L2   115715 · PVBand    69928 · EPE  79 ·   13.6s
+[test3] maskstudio_60    L2    83457 · PVBand    74839 · EPE  53 ·   24.9s
+[test4] none             L2    82418 · PVBand     7391 · EPE  64 ·    8.0s
+[test4] simpleilt_20     L2    18436 · PVBand    25852 · EPE   2 ·   10.7s
+[test4] maskstudio_20    L2    48591 · PVBand    45107 · EPE  19 ·   13.9s
+[test4] maskstudio_60    L2    15697 · PVBand    23787 · EPE   2 ·   24.5s
+[test5] none             L2   101794 · PVBand    58422 · EPE  61 ·    7.9s
+[test5] simpleilt_20     L2    40638 · PVBand    57099 · EPE   2 ·   10.9s
+[test5] maskstudio_20    L2    53828 · PVBand    59246 · EPE   9 ·   13.9s
+[test5] maskstudio_60    L2    39460 · PVBand    55447 · EPE   2 ·   24.5s
+[test6] none             L2   108745 · PVBand    46357 · EPE  68 ·    8.0s
+[test6] simpleilt_20     L2    40029 · PVBand    51610 · EPE   0 ·   10.5s
+[test6] maskstudio_20    L2    57396 · PVBand    50408 · EPE  14 ·   13.8s
+[test6] maskstudio_60    L2    38184 · PVBand    50652 · EPE   1 ·   24.4s
+[test7] none             L2    92004 · PVBand    49855 · EPE  55 ·    8.0s
+[test7] simpleilt_20     L2    31214 · PVBand    47597 · EPE   2 ·   10.3s
+[test7] maskstudio_20    L2    40022 · PVBand    49045 · EPE  10 ·   13.4s
+[test7] maskstudio_60    L2    34024 · PVBand    44349 · EPE   2 ·   24.4s
+[test8] none             L2    49604 · PVBand    18877 · EPE  37 ·    8.0s
+[test8] simpleilt_20     L2    16982 · PVBand    23754 · EPE   1 ·   10.9s
+[test8] maskstudio_20    L2    24251 · PVBand    21663 · EPE   7 ·   13.9s
+[test8] maskstudio_60    L2    16349 · PVBand    21263 · EPE   0 ·   24.2s
+[test9] none             L2   108075 · PVBand    61679 · EPE  57 ·    8.2s
+[test9] simpleilt_20     L2    49726 · PVBand    63885 · EPE   3 ·   11.3s
+[test9] maskstudio_20    L2    62026 · PVBand    59419 · EPE  12 ·   13.5s
+[test9] maskstudio_60    L2    45903 · PVBand    63957 · EPE   2 ·   24.4s
+[test10] none             L2    39674 · PVBand    15200 · EPE  20 ·    8.0s
+[test10] simpleilt_20     L2    11281 · PVBand    19838 · EPE   0 ·   11.0s
+[test10] maskstudio_20    L2    11205 · PVBand    20108 · EPE   0 ·   13.6s
+[test10] maskstudio_60    L2    11091 · PVBand    17070 · EPE   0 ·   24.0s
+[평균] none             L2    95956 · PVBand    39242 · EPE 64.0 · 8.1s · SimpleILT보다 L2+PVB 좋음 0/10
+[평균] simpleilt_20     L2    38522 · PVBand    47370 · EPE 8.2 · 11.0s · SimpleILT보다 L2+PVB 좋음 0/10
+[평균] maskstudio_20    L2    53365 · PVBand    47249 · EPE 20.5 · 13.7s · SimpleILT보다 L2+PVB 좋음 0/10
+[평균] maskstudio_60    L2    36952 · PVBand    44990 · EPE 7.0 · 24.4s · SimpleILT보다 L2+PVB 좋음 10/10
+exit=0

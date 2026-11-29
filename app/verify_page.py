@@ -25,10 +25,11 @@ def render(app_dir):
     with st.expander('결과 폴더 위치', expanded=False):
         base = Path(st.text_input('report_* 폴더가 있는 위치', str(app_dir), key='verify_base')).expanduser()
     st.caption('읽기 전용 화면입니다. 이 화면은 계산을 하지 않고 lab/ 스크립트가 저장한 결과만 보여줍니다. 모든 결과는 시뮬레이션상 예측 출력입니다.')
-    tabs = st.tabs(['증거 묶음 · 게이트', '모델 검증 (v12)', '요약', '36회 실험', '공정성 · 최적 노광량', '초점 공정 윈도우', '조명 6종', '계산 검증'])
+    tabs = st.tabs(['증거 묶음 · 게이트', '모델 검증 (v12)', '벤치마크 ICCAD13', '요약', '36회 실험', '공정성 · 최적 노광량', '초점 공정 윈도우', '조명 6종', '계산 검증'])
     with tabs[0]: _evidence(Path(app_dir))
     with tabs[1]: _v12(Path(app_dir))
-    tabs = tabs[2:]
+    with tabs[2]: _bench(Path(app_dir))
+    tabs = tabs[3:]
     with tabs[0]: _summary(base)
     with tabs[1]: _runs(base)
     with tabs[2]: _fair(base)
@@ -294,3 +295,45 @@ def _v12(app_dir):
     if rep.is_file():
         with st.expander('검증 결과 요약 문서 (VALIDATION_REPORT.md)'):
             st.markdown(rep.read_text(encoding='utf-8'))
+
+
+# ---------------------------------------------------------------- v12: ICCAD13 벤치마크
+METHOD_KO = {'none': '보정 없음', 'simpleilt_20': 'OpenILT SimpleILT 20회', 'simpleilt_60': 'OpenILT SimpleILT 60회',
+             'maskstudio_20': 'MaskStudio 20회', 'maskstudio_60': 'MaskStudio 60회'}
+
+
+def _bench(app_dir):
+    import json
+    R = app_dir.parent / 'benchmark' / 'iccad13' / 'results'
+    files = sorted(R.glob('M1_test*.json'), key=lambda p: int(p.stem.replace('M1_test', '')))
+    if not files:
+        return _missing('benchmark/iccad13/results', 'python benchmark/iccad13/run.py')
+    recs = [json.loads(p.read_text()) for p in files]
+    extra = _jload(R / 'extra_simpleilt60.json') or {}
+    rows = []
+    for r in recs:
+        ms = dict(r['methods'])
+        if str(r['testcase']) in extra:
+            ms['simpleilt_60'] = extra[str(r['testcase'])]
+        for k, v in ms.items():
+            rows.append(dict(클립=f"M1_test{r['testcase']}", 방법=METHOD_KO.get(k, k), key=k, L2=v['L2'], PVBand=v['PVBand'], EPE=v['EPE'], 초=v['seconds']))
+    df = pd.DataFrame(rows)
+    st.markdown('**ICCAD 2013 마스크 최적화 벤치마크** — 실제 M1 배선 클립 10개. 리소그래피 모델과 평가 코드는 OpenILT(MIT) 것을 수정 없이 사용하고, '
+                '최적화 방법만 바꿔 같은 지표(L2·PVBand·EPE, 낮을수록 좋음)로 비교합니다. 최적화 512×512(4 nm/px), 평가 2048×2048.')
+    avg = df.groupby(['key', '방법'])[['L2', 'PVBand', 'EPE', '초']].mean().reset_index()
+    order = [k for k in ['none', 'simpleilt_20', 'maskstudio_20', 'simpleilt_60', 'maskstudio_60'] if k in set(avg['key'])]
+    avg = avg.set_index('key').loc[order].reset_index()
+    st.dataframe(avg.drop(columns='key').round(1), hide_index=True, width='stretch')
+    piv = df.pivot_table(index='클립', columns='key', values='L2', aggfunc='first')
+    pvb = df.pivot_table(index='클립', columns='key', values='PVBand', aggfunc='first')
+    pairs = [('maskstudio_20', 'simpleilt_20'), ('maskstudio_60', 'simpleilt_60'), ('maskstudio_60', 'simpleilt_20')]
+    c = st.columns(len(pairs))
+    for col, (a, b) in zip(c, pairs):
+        if a in piv and b in piv:
+            win = int(((piv[a] + pvb[a]) < (piv[b] + pvb[b])).sum())
+            col.metric(f"{METHOD_KO[a]} vs {METHOD_KO[b]}", f"{win} / {len(piv)} 클립 우세", f"L2 {(piv[a].mean() / piv[b].mean() - 1) * 100:+.1f}% · PVB {(pvb[a].mean() / pvb[b].mean() - 1) * 100:+.1f}%", delta_color='inverse')
+    spec = {'mark': {'type': 'bar'}, 'encoding': {'x': {'field': '클립', 'type': 'nominal', 'sort': [f'M1_test{i}' for i in range(1, 11)], 'title': None},
+            'xOffset': {'field': '방법'}, 'y': {'field': 'L2', 'type': 'quantitative', 'title': 'L2 (낮을수록 좋음)'}, 'color': {'field': '방법', 'type': 'nominal'}}, 'height': 260}
+    st.vega_lite_chart(df[df['key'] != 'none'], spec)
+    st.caption('판정 원칙: 같은 반복 수끼리 비교합니다(20 vs 20, 60 vs 60). 20회에서는 MaskStudio 방식이 SimpleILT보다 나빴고, 이 결과도 그대로 표시합니다. '
+               '참고용 공개 수치(NVIDIA arXiv 2411.07311, GPU·다른 설정, ICCAD13 평균): A2-ILT MSE 36,622 / PV 50,157, MultiILT 27,174 / 39,873 — 설정이 달라 직접 순위 비교에는 쓰지 않습니다.')

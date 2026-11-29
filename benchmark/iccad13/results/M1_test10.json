@@ -1,0 +1,38 @@
+{
+ "testcase": 10,
+ "target_pixels_2048": 104004,
+ "methods": {
+  "none": {
+   "L2": 39674.0,
+   "PVBand": 15200,
+   "EPE": 20,
+   "seconds": 8.048310995101929
+  },
+  "simpleilt_20": {
+   "L2": 11281.0,
+   "PVBand": 19838,
+   "EPE": 0,
+   "seconds": 11.028151988983154
+  },
+  "maskstudio_20": {
+   "L2": 11205.0,
+   "PVBand": 20108,
+   "EPE": 0,
+   "seconds": 13.594539165496826,
+   "candidate": "iter_20_t_0.5",
+   "candidates": 26,
+   "worst_corner_l2_512": 1225.0,
+   "nominal_l2_512": 750.0
+  },
+  "maskstudio_60": {
+   "L2": 11091.0,
+   "PVBand": 17070,
+   "EPE": 0,
+   "seconds": 24.00331401824951,
+   "candidate": "iter_50_t_0.4",
+   "candidates": 66,
+   "worst_corner_l2_512": 773.0,
+   "nominal_l2_512": 562.0
+  }
+ }
+}

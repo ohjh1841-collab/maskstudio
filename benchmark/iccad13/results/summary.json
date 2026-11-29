@@ -1,0 +1,38 @@
+{
+ "average": {
+  "none": {
+   "L2": 95956.1,
+   "PVBand": 39241.9,
+   "EPE": 64.0,
+   "seconds": 8.094315338134766
+  },
+  "simpleilt_20": {
+   "L2": 38521.9,
+   "PVBand": 47370.1,
+   "EPE": 8.2,
+   "seconds": 10.972585463523865
+  },
+  "maskstudio_20": {
+   "L2": 53365.2,
+   "PVBand": 47249.3,
+   "EPE": 20.5,
+   "seconds": 13.721606349945068
+  },
+  "maskstudio_60": {
+   "L2": 36951.6,
+   "PVBand": 44989.9,
+   "EPE": 7.0,
+   "seconds": 24.36678740978241
+  }
+ },
+ "wins_vs_simpleilt_L2plusPVB": {
+  "none": 0,
+  "simpleilt_20": 0,
+  "maskstudio_20": 0,
+  "maskstudio_60": 10
+ },
+ "device": "cpu",
+ "torch": "2.14.0",
+ "setting": "opt 512x512 (4nm/px), eval 2048x2048, OpenILT lithosimple + evaluation.Basic/EPEChecker",
+ "published_reference": "NVIDIA arXiv 2411.07311 Table 4 (ICCAD13 \ud3c9\uade0, GPU\u00b7\ub2e4\ub978 \uc124\uc815): A2-ILT MSE 36622/PV 50157, MultiILT ref 27174/39873 \u2014 \uc9c1\uc811 \ube44\uad50\uc6a9 \uc544\ub2d8(\uc124\uc815 \ub2e4\ub984)"
+}
