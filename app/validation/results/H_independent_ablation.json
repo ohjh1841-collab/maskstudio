@@ -1,0 +1,261 @@
+{
+ "torchlitho_source_points": 188,
+ "own_source_points": 192,
+ "torchlitho_weight_range": [
+  1.0,
+  1.0
+ ],
+ "cases": [
+  {
+   "NA": 0.3,
+   "source": "own_grid",
+   "dx": "9nm",
+   "pixel_sinc": false,
+   "worst_rel_diff": 0.051012860471173586,
+   "worst_rel_diff_after_scale": 0.03627860351070154,
+   "per_pattern": {
+    "dense_squares": 0.027237996574835267,
+    "cross": 0.013317806235755078,
+    "line_space": 0.018668923319327707,
+    "l_corner": 0.030434632802882097,
+    "separated_squares": 0.051012860471173586
+   }
+  },
+  {
+   "NA": 0.3,
+   "source": "own_grid",
+   "dx": "9nm",
+   "pixel_sinc": true,
+   "worst_rel_diff": 0.05107772667931175,
+   "worst_rel_diff_after_scale": 0.0362199122425815,
+   "per_pattern": {
+    "dense_squares": 0.027206201865210167,
+    "cross": 0.013716561808300184,
+    "line_space": 0.018633859960436615,
+    "l_corner": 0.030460602274449806,
+    "separated_squares": 0.05107772667931175
+   }
+  },
+  {
+   "NA": 0.3,
+   "source": "own_grid",
+   "dx": "8.89nm",
+   "pixel_sinc": false,
+   "worst_rel_diff": 0.047974056901734646,
+   "worst_rel_diff_after_scale": 0.03255326681660099,
+   "per_pattern": {
+    "dense_squares": 0.02486405347903891,
+    "cross": 0.023859923968346276,
+    "line_space": 0.01568713853997013,
+    "l_corner": 0.02874772792909288,
+    "separated_squares": 0.047974056901734646
+   }
+  },
+  {
+   "NA": 0.3,
+   "source": "own_grid",
+   "dx": "8.89nm",
+   "pixel_sinc": true,
+   "worst_rel_diff": 0.048040414049950506,
+   "worst_rel_diff_after_scale": 0.032495781072963796,
+   "per_pattern": {
+    "dense_squares": 0.024833287322127594,
+    "cross": 0.024251233321335903,
+    "line_space": 0.015652947141389685,
+    "l_corner": 0.028778628710048125,
+    "separated_squares": 0.048040414049950506
+   }
+  },
+  {
+   "NA": 0.3,
+   "source": "torchlitho",
+   "dx": "9nm",
+   "pixel_sinc": false,
+   "worst_rel_diff": 0.04730999163512014,
+   "worst_rel_diff_after_scale": 0.03483367886191595,
+   "per_pattern": {
+    "dense_squares": 0.02680538222388216,
+    "cross": 0.010775774397914247,
+    "line_space": 0.018114045057344905,
+    "l_corner": 0.02959492742454534,
+    "separated_squares": 0.04730999163512014
+   }
+  },
+  {
+   "NA": 0.3,
+   "source": "torchlitho",
+   "dx": "9nm",
+   "pixel_sinc": true,
+   "worst_rel_diff": 0.047376103773381625,
+   "worst_rel_diff_after_scale": 0.034775261339268025,
+   "per_pattern": {
+    "dense_squares": 0.02677372552453775,
+    "cross": 0.011174580285899719,
+    "line_space": 0.018078983373200724,
+    "l_corner": 0.029623404496069233,
+    "separated_squares": 0.047376103773381625
+   }
+  },
+  {
+   "NA": 0.3,
+   "source": "torchlitho",
+   "dx": "8.89nm",
+   "pixel_sinc": false,
+   "worst_rel_diff": 0.044206532670586815,
+   "worst_rel_diff_after_scale": 0.03104614196893751,
+   "per_pattern": {
+    "dense_squares": 0.024380929700515704,
+    "cross": 0.021542192507794808,
+    "line_space": 0.015068818048639424,
+    "l_corner": 0.02820867001932767,
+    "separated_squares": 0.044206532670586815
+   }
+  },
+  {
+   "NA": 0.3,
+   "source": "torchlitho",
+   "dx": "8.89nm",
+   "pixel_sinc": true,
+   "worst_rel_diff": 0.044274167471055316,
+   "worst_rel_diff_after_scale": 0.030988947275368224,
+   "per_pattern": {
+    "dense_squares": 0.024350323437985464,
+    "cross": 0.02193339374602151,
+    "line_space": 0.015034646877152832,
+    "l_corner": 0.028243845510499854,
+    "separated_squares": 0.044274167471055316
+   }
+  },
+  {
+   "NA": 0.5,
+   "source": "own_grid",
+   "dx": "9nm",
+   "pixel_sinc": false,
+   "worst_rel_diff": 0.0689429334111545,
+   "worst_rel_diff_after_scale": 0.0334441243060579,
+   "per_pattern": {
+    "dense_squares": 0.03400385770761023,
+    "cross": 0.0689429334111545,
+    "line_space": 0.03612476584333812,
+    "l_corner": 0.05008529309439888,
+    "separated_squares": 0.03040538411965737
+   }
+  },
+  {
+   "NA": 0.5,
+   "source": "own_grid",
+   "dx": "9nm",
+   "pixel_sinc": true,
+   "worst_rel_diff": 0.06820199404770759,
+   "worst_rel_diff_after_scale": 0.03326499504890994,
+   "per_pattern": {
+    "dense_squares": 0.033708735371833255,
+    "cross": 0.06820199404770759,
+    "line_space": 0.03606437539713077,
+    "l_corner": 0.04915714666456253,
+    "separated_squares": 0.029211205325722786
+   }
+  },
+  {
+   "NA": 0.5,
+   "source": "own_grid",
+   "dx": "8.89nm",
+   "pixel_sinc": false,
+   "worst_rel_diff": 0.024118502704256025,
+   "worst_rel_diff_after_scale": 0.02281020634420172,
+   "per_pattern": {
+    "dense_squares": 0.024118502704256025,
+    "cross": 0.011514781374579581,
+    "line_space": 0.014589055308759766,
+    "l_corner": 0.012780284787491013,
+    "separated_squares": 0.014920084358180619
+   }
+  },
+  {
+   "NA": 0.5,
+   "source": "own_grid",
+   "dx": "8.89nm",
+   "pixel_sinc": true,
+   "worst_rel_diff": 0.02407159611215003,
+   "worst_rel_diff_after_scale": 0.02271391456259328,
+   "per_pattern": {
+    "dense_squares": 0.02407159611215003,
+    "cross": 0.010843278256335373,
+    "line_space": 0.014961515430007224,
+    "l_corner": 0.013403891899325011,
+    "separated_squares": 0.014845087865908402
+   }
+  },
+  {
+   "NA": 0.5,
+   "source": "torchlitho",
+   "dx": "9nm",
+   "pixel_sinc": false,
+   "worst_rel_diff": 0.06260655630084541,
+   "worst_rel_diff_after_scale": 0.03232672290636781,
+   "per_pattern": {
+    "dense_squares": 0.03219403791897517,
+    "cross": 0.06260655630084541,
+    "line_space": 0.030209113186765005,
+    "l_corner": 0.047287534348190455,
+    "separated_squares": 0.032310940388985555
+   }
+  },
+  {
+   "NA": 0.5,
+   "source": "torchlitho",
+   "dx": "9nm",
+   "pixel_sinc": true,
+   "worst_rel_diff": 0.061874930166503694,
+   "worst_rel_diff_after_scale": 0.03214732242705477,
+   "per_pattern": {
+    "dense_squares": 0.032051560129913025,
+    "cross": 0.061874930166503694,
+    "line_space": 0.030070648139981046,
+    "l_corner": 0.046362075849451435,
+    "separated_squares": 0.031099596485202764
+   }
+  },
+  {
+   "NA": 0.5,
+   "source": "torchlitho",
+   "dx": "8.89nm",
+   "pixel_sinc": false,
+   "worst_rel_diff": 0.026042674763046603,
+   "worst_rel_diff_after_scale": 0.02219257750618639,
+   "per_pattern": {
+    "dense_squares": 0.026042674763046603,
+    "cross": 0.009624809504088382,
+    "line_space": 0.011648003000309371,
+    "l_corner": 0.010527610577975046,
+    "separated_squares": 0.016243402385392756
+   }
+  },
+  {
+   "NA": 0.5,
+   "source": "torchlitho",
+   "dx": "8.89nm",
+   "pixel_sinc": true,
+   "worst_rel_diff": 0.026234597607952045,
+   "worst_rel_diff_after_scale": 0.022082496673085334,
+   "per_pattern": {
+    "dense_squares": 0.026234597607952045,
+    "cross": 0.009822845716937529,
+    "line_space": 0.012042004949680146,
+    "l_corner": 0.011170120898195003,
+    "separated_squares": 0.016167950688300597
+   }
+  }
+ ],
+ "best": {
+  "NA": 0.5,
+  "source": "own_grid",
+  "dx": "8.89nm",
+  "pixel_sinc": true,
+  "worst_rel_diff": 0.02407159611215003,
+  "worst_rel_diff_after_scale": 0.02271391456259328
+ },
+ "note": "어느 조합에서 차이가 가장 줄어드는지로 원인을 소거. TorchLitho 조명점 사용 = 조명 표본 차이 제거, sinc = 화소 모양(사각 화소) 스펙트럼 보정.",
+ "step": "H_independent_ablation",
+ "finished_utc": "2026-11-29T16:35:57.865776+00:00"
+}

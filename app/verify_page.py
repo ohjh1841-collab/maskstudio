@@ -292,6 +292,7 @@ def _v12(app_dir):
         tbl = tbl.rename(columns=dict(dose='노광량 ±5%', focus='초점 ±60 nm', ds='조명 σ ±0.02', tf='임계값 ±5%', bias='마스크 경계 ±2 nm'))
         st.write('**요인별 IoU 최대 하락 (패턴 평균, 한 번에 한 요인)**'); st.dataframe(tbl.round(3), width='stretch')
         st.caption(F.get('note', ''))
+    _v12b(R)
     if rep.is_file():
         with st.expander('검증 결과 요약 문서 (VALIDATION_REPORT.md)'):
             st.markdown(rep.read_text(encoding='utf-8'))
@@ -337,3 +338,36 @@ def _bench(app_dir):
     st.vega_lite_chart(df[df['key'] != 'none'], spec)
     st.caption('판정 원칙: 같은 반복 수끼리 비교합니다(20 vs 20, 60 vs 60). 20회에서는 MaskStudio 방식이 SimpleILT보다 나빴고, 이 결과도 그대로 표시합니다. '
                '참고용 공개 수치(NVIDIA arXiv 2411.07311, GPU·다른 설정, ICCAD13 평균): A2-ILT MSE 36,622 / PV 50,157, MultiILT 27,174 / 39,873 — 설정이 달라 직접 순위 비교에는 쓰지 않습니다.')
+
+
+def _v12b(R):
+    """신뢰성 보강(suite2) 결과: 있으면 표시."""
+    G, H, I, J = (_jload(R / f) for f in ('G_edge_margin.json', 'H_independent_ablation.json', 'I_subpixel_meef.json', 'J_mc_convergence.json'))
+    if not any((G, H, I, J)):
+        st.info('신뢰성 보강 검증(가장자리 영향권·독립 계산기 원인 소거·MEEF·몬테카를로 수렴)은 아직 실행 전입니다 — app/validation/suite2.py')
+        return
+    st.subheader('5. 신뢰성 보강')
+    if G:
+        mg = G['safe_margin_px']; minpat = min(p['min_edge_distance_px'] for p in G['patterns'])
+        c = st.columns(4)
+        for col, tol in zip(c, ('0.05', '0.02', '0.01')):
+            col.metric(f'광도 편차 ≤ {float(tol) * 100:g}% 영역', f"가장자리 {mg.get(tol)} px 안쪽", '패턴 모두 포함' if G['verdict'].get(tol) else '일부 패턴이 영향권')
+        c[3].metric('패턴과 가장자리 최소 거리', f'{minpat} px')
+    if H:
+        df = pd.DataFrame([{k: v for k, v in c.items() if k != 'per_pattern'} for c in H['cases']])
+        st.write('**독립 계산기 원인 소거** (최대 상대차, 낮을수록 일치)'); st.dataframe(df.round(4), hide_index=True, width='stretch')
+        b = H['best']; st.caption(f"가장 잘 맞는 조합: NA {b['NA']} · 조명점 {b['source']} · 격자 {b['dx']} · sinc {b['pixel_sinc']} → {b['worst_rel_diff']:.4f}")
+    if I:
+        df = pd.DataFrame([dict(패턴=c['pattern'], 상태={'before': '보정 없음', 'after_edge': '경계 보정', 'after_optimize': '픽셀 ILT'}[c['state']],
+                                MEEF_중앙값=c['meef_median'], MEEF_최대=c['meef_max'], 아화소_CD오차_평균_nm=c['subpixel_cd_abs_error_mean_nm'],
+                                아화소_CD오차_최대_nm=c['subpixel_cd_abs_error_max_nm']) for c in I['cases']])
+        st.write('**아화소 CD와 MEEF** (MEEF 1 = 마스크 오차가 그대로 전달, 1 초과 = 증폭)'); st.dataframe(df.round(3), hide_index=True, width='stretch')
+        st.caption(I.get('note', ''))
+    K = _jload(R / 'K_boundary_cause.json')
+    if K:
+        kd = pd.DataFrame(K['cases']).groupby('NA').max(numeric_only=True).reset_index()
+        st.write('**독립 계산기 차이의 원인 확인** — 가장자리를 뺀 안쪽만 비교 / TorchLitho 광도를 투명 마스크 광도로 평탄화한 뒤 비교')
+        st.dataframe(kd.round(4), hide_index=True, width='stretch'); st.caption(K.get('note', ''))
+    if J:
+        df = pd.DataFrame([dict(패턴=k, 평균_개선=v['mean_gain'], 신뢰하한_95=v['ci95_low'], 개선_표본_비율=v['frac_improved']) for k, v in J['significance'].items()])
+        st.write(f"**몬테카를로 수렴** ({J['samples']}표본, 다른 난수)"); st.dataframe(df.round(3), hide_index=True, width='stretch')

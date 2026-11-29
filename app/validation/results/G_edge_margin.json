@@ -1,0 +1,182 @@
+{
+ "profile": [
+  {
+   "edge_distance_px": 0,
+   "max_abs_dev": 0.47354328632354736,
+   "mean": 1.2460191696882248
+  },
+  {
+   "edge_distance_px": 1,
+   "max_abs_dev": 0.4541451930999756,
+   "mean": 1.2320382167131474
+  },
+  {
+   "edge_distance_px": 2,
+   "max_abs_dev": 0.40040504932403564,
+   "mean": 1.2035550357479798
+  },
+  {
+   "edge_distance_px": 3,
+   "max_abs_dev": 0.3242528438568115,
+   "mean": 1.165804162218764
+  },
+  {
+   "edge_distance_px": 4,
+   "max_abs_dev": 0.24136102199554443,
+   "mean": 1.1254326365888119
+  },
+  {
+   "edge_distance_px": 5,
+   "max_abs_dev": 0.16653048992156982,
+   "mean": 1.088768293602126
+  },
+  {
+   "edge_distance_px": 6,
+   "max_abs_dev": 0.10985302925109863,
+   "mean": 1.06031663233743
+  },
+  {
+   "edge_distance_px": 7,
+   "max_abs_dev": 0.07485091686248779,
+   "mean": 1.041906012730165
+  },
+  {
+   "edge_distance_px": 8,
+   "max_abs_dev": 0.058912038803100586,
+   "mean": 1.0326678333804011
+  },
+  {
+   "edge_distance_px": 9,
+   "max_abs_dev": 0.05648541450500488,
+   "mean": 1.0297668999241245
+  },
+  {
+   "edge_distance_px": 10,
+   "max_abs_dev": 0.0568695068359375,
+   "mean": 1.0295774325728417
+  },
+  {
+   "edge_distance_px": 11,
+   "max_abs_dev": 0.056789398193359375,
+   "mean": 1.0288971780702985
+  },
+  {
+   "edge_distance_px": 12,
+   "max_abs_dev": 0.05188143253326416,
+   "mean": 1.0258265233465604
+  },
+  {
+   "edge_distance_px": 13,
+   "max_abs_dev": 0.04181206226348877,
+   "mean": 1.0200865307339915
+  },
+  {
+   "edge_distance_px": 14,
+   "max_abs_dev": 0.028649330139160156,
+   "mean": 1.0127537009807734
+  },
+  {
+   "edge_distance_px": 15,
+   "max_abs_dev": 0.015580892562866211,
+   "mean": 1.0055810397863387
+  },
+  {
+   "edge_distance_px": 16,
+   "max_abs_dev": 0.006111025810241699,
+   "mean": 1.0001933568467696
+  },
+  {
+   "edge_distance_px": 17,
+   "max_abs_dev": 0.006648004055023193,
+   "mean": 0.9974552043106245
+  },
+  {
+   "edge_distance_px": 18,
+   "max_abs_dev": 0.006726861000061035,
+   "mean": 0.9972167485816912
+  },
+  {
+   "edge_distance_px": 19,
+   "max_abs_dev": 0.005276203155517578,
+   "mean": 0.9984846963059335
+  },
+  {
+   "edge_distance_px": 20,
+   "max_abs_dev": 0.006482958793640137,
+   "mean": 0.9999024569988251
+  }
+ ],
+ "safe_margin_px": {
+  "0.05": 13,
+  "0.02": 15,
+  "0.01": 38
+ },
+ "patterns": [
+  {
+   "job": "job_20261026_141222_339915",
+   "min_edge_distance_px": 13
+  },
+  {
+   "job": "job_batch_20261127_104358_cross_optimize_60_tv0.0001",
+   "min_edge_distance_px": 15
+  },
+  {
+   "job": "job_batch_20261127_104424_line_space_optimize_60_tv0.0001",
+   "min_edge_distance_px": 15
+  },
+  {
+   "job": "job_batch_20261127_104451_l_corner_optimize_60_tv0.0001",
+   "min_edge_distance_px": 17
+  },
+  {
+   "job": "job_batch_20261127_104518_separated_squares_optimize_60_tv0.0001",
+   "min_edge_distance_px": 12
+  },
+  {
+   "job": "job_batch_20261127_110044_line_end_optimize_60_tv0.0001",
+   "min_edge_distance_px": 12
+  },
+  {
+   "job": "job_batch_20261127_110121_complex_optimize_60_tv0.0001",
+   "min_edge_distance_px": 10
+  },
+  {
+   "job": "job_batch_20261127_110158_ls_p12_optimize_60_tv0.0001",
+   "min_edge_distance_px": 15
+  },
+  {
+   "job": "job_batch_20261127_110224_ls_p14_optimize_60_tv0.0001",
+   "min_edge_distance_px": 15
+  },
+  {
+   "job": "job_batch_20261127_110251_ls_p16_optimize_60_tv0.0001",
+   "min_edge_distance_px": 15
+  },
+  {
+   "job": "job_batch_20261127_110318_ls_p18_optimize_60_tv0.0001",
+   "min_edge_distance_px": 15
+  },
+  {
+   "job": "job_batch_20261127_110344_ls_p20_optimize_60_tv0.0001",
+   "min_edge_distance_px": 15
+  },
+  {
+   "job": "job_batch_20261127_110411_ls_p24_optimize_60_tv0.0001",
+   "min_edge_distance_px": 10
+  }
+ ],
+ "interior_max_dev": {
+  "2": 0.40040504932403564,
+  "5": 0.16653048992156982,
+  "10": 0.0568695068359375,
+  "15": 0.015580892562866211
+ },
+ "verdict": {
+  "0.05": false,
+  "0.02": false,
+  "0.01": false
+ },
+ "note": "가장자리 거리 k = 가장 가까운 격자 경계까지의 화소 수. safe_margin = 그 거리 이상에서 투명 마스크 광도 편차가 허용치 이하가 되는 최소 거리.",
+ "step": "G_edge_margin",
+ "finished_utc": "2026-11-29T16:35:55.284184+00:00"
+}
