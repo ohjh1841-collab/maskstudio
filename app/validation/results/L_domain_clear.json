@@ -1,0 +1,51 @@
+{
+ "cases": [
+  {
+   "canvas_px": 81,
+   "canvas_nm": 720.0,
+   "core81_max_dev": 0.47354328632354736,
+   "pattern_zone_max_dev": 0.0568695068359375,
+   "center": 0.9940508008003235,
+   "seconds": 1.6150920391082764
+  },
+  {
+   "canvas_px": 121,
+   "canvas_nm": 1080.0,
+   "core81_max_dev": 0.01262211799621582,
+   "pattern_zone_max_dev": 0.008898258209228516,
+   "center": 1.0027159452438354,
+   "seconds": 0.14360785484313965
+  },
+  {
+   "canvas_px": 161,
+   "canvas_nm": 1440.0,
+   "core81_max_dev": 0.0029738545417785645,
+   "pattern_zone_max_dev": 0.0026738643646240234,
+   "center": 1.0022692680358887,
+   "seconds": 0.17429423332214355
+  },
+  {
+   "canvas_px": 201,
+   "canvas_nm": 1800.0,
+   "core81_max_dev": 0.003247857093811035,
+   "pattern_zone_max_dev": 0.001951456069946289,
+   "center": 0.9992206692695618,
+   "seconds": 0.297213077545166
+  },
+  {
+   "canvas_px": 241,
+   "canvas_nm": 2160.0,
+   "core81_max_dev": 0.0012060999870300293,
+   "pattern_zone_max_dev": 0.0012060999870300293,
+   "center": 0.9988468885421753,
+   "seconds": 0.3589489459991455
+  }
+ ],
+ "guard_rule": {
+  "min_canvas_px_for_1pct": 161,
+  "margin_px": 40,
+  "note": "원래 81×81 영역 어디서나 투명 마스크 광도 편차 ≤1%가 되는 최소 계산 영역과, 그때 패턴 영역 바깥에 두는 여백(px)"
+ },
+ "step": "L_domain_clear",
+ "finished_utc": "2026-11-29T16:53:01.122666+00:00"
+}
