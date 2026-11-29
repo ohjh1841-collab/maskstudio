@@ -1,0 +1,69 @@
+{
+ "canvas_px": 161,
+ "iters": 60,
+ "rows": [
+  {
+   "pattern": "dense_squares",
+   "before_worst": 0.7922419460881,
+   "old_mask_worst": 0.8488437676254935,
+   "reopt_worst": 0.9394321766561514,
+   "reopt_nominal": 0.9658119658119658,
+   "candidate": "iter_60_t_0.45",
+   "gain_old_mask": 0.05660182153739357,
+   "gain_reopt": 0.14719023056805147,
+   "seconds": 52.14427709579468,
+   "mask_pixels_outside_core": 1896
+  },
+  {
+   "pattern": "cross",
+   "before_worst": 0.5972359328726555,
+   "old_mask_worst": 0.8898385565052231,
+   "reopt_worst": 0.8933859822309971,
+   "reopt_nominal": 0.9249753208292202,
+   "candidate": "iter_55_t_0.55",
+   "gain_old_mask": 0.2926026236325676,
+   "gain_reopt": 0.29615004935834155,
+   "seconds": 53.32665276527405,
+   "mask_pixels_outside_core": 1188
+  },
+  {
+   "pattern": "line_space",
+   "before_worst": 0.7421271538918598,
+   "old_mask_worst": 0.8602666666666666,
+   "reopt_worst": 0.9310754604872252,
+   "reopt_nominal": 0.9444115907746895,
+   "candidate": "iter_60_t_0.5",
+   "gain_old_mask": 0.11813951277480683,
+   "gain_reopt": 0.18894830659536543,
+   "seconds": 53.6083619594574,
+   "mask_pixels_outside_core": 1374
+  },
+  {
+   "pattern": "l_corner",
+   "before_worst": 0.7599544937428896,
+   "old_mask_worst": 0.9248035914702581,
+   "reopt_worst": 0.9090909090909091,
+   "reopt_nominal": 0.9386637458926615,
+   "candidate": "iter_50_t_0.4",
+   "gain_old_mask": 0.16484909772736855,
+   "gain_reopt": 0.14913641534801947,
+   "seconds": 51.0771758556366,
+   "mask_pixels_outside_core": 537
+  },
+  {
+   "pattern": "separated_squares",
+   "before_worst": 0.7319223985890653,
+   "old_mask_worst": 0.9281961471103327,
+   "reopt_worst": 0.9371900826446281,
+   "reopt_nominal": 0.946218487394958,
+   "candidate": "iter_60_t_0.45",
+   "gain_old_mask": 0.19627374852126744,
+   "gain_reopt": 0.20526768405556284,
+   "seconds": 52.56026601791382,
+   "mask_pixels_outside_core": 1358
+  }
+ ],
+ "note": "넓은 영역(161 px = 1440 nm, 원래 패턴 영역 바깥 여백 40 px)에서 같은 규칙의 임계값으로 재최적화. 최저 노광량 IoU는 노광량 0.95/1.00/1.05 중 최저, 전체 계산 영역 기준.",
+ "step": "N_domain_reopt",
+ "finished_utc": "2026-11-29T17:01:24.734188+00:00"
+}

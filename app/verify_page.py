@@ -351,7 +351,7 @@ def _v12b(R):
         mg = G['safe_margin_px']; minpat = min(p['min_edge_distance_px'] for p in G['patterns'])
         c = st.columns(4)
         for col, tol in zip(c, ('0.05', '0.02', '0.01')):
-            col.metric(f'광도 편차 ≤ {float(tol) * 100:g}% 영역', f"가장자리 {mg.get(tol)} px 안쪽", '패턴 모두 포함' if G['verdict'].get(tol) else '일부 패턴이 영향권')
+            col.metric(f'광도 편차 ≤ {float(tol) * 100:g}% 영역', f"가장자리에서 {mg.get(tol)} px 이상", '패턴 모두 포함' if G['verdict'].get(tol) else '일부 패턴이 영향권')
         c[3].metric('패턴과 가장자리 최소 거리', f'{minpat} px')
     if H:
         df = pd.DataFrame([{k: v for k, v in c.items() if k != 'per_pattern'} for c in H['cases']])
@@ -363,6 +363,21 @@ def _v12b(R):
                                 아화소_CD오차_최대_nm=c['subpixel_cd_abs_error_max_nm']) for c in I['cases']])
         st.write('**아화소 CD와 MEEF** (MEEF 1 = 마스크 오차가 그대로 전달, 1 초과 = 증폭)'); st.dataframe(df.round(3), hide_index=True, width='stretch')
         st.caption(I.get('note', ''))
+    L, M_, N_ = (_jload(R / f) for f in ('L_domain_clear.json', 'M_domain_reeval.json', 'N_domain_reopt.json'))
+    if L:
+        st.write('**계산 영역 확장과 여백 규칙** — 화소 9 nm 유지, 영역만 확장 · 원래 패턴 영역(81×81)의 투명 마스크 광도 편차')
+        st.dataframe(pd.DataFrame(L['cases'])[['canvas_px', 'canvas_nm', 'core81_max_dev', 'pattern_zone_max_dev']].round(4), hide_index=True, width='stretch')
+        g = L['guard_rule']; st.caption(f"여백 규칙: 계산 영역 {g['min_canvas_px_for_1pct']} px 이상(패턴 영역 바깥 여백 {g['margin_px']} px)이면 편차 1% 이하")
+    if M_:
+        sm = M_['summary']
+        c = st.columns(3)
+        c[0].metric('결론 유지 (개선 방향)', f"{sm['conclusion_kept']} / {sm['n']}")
+        c[1].metric('ILT 평균 개선 (81 px → 넓은 영역)', f"{sm['ilt_gain_big_mean']:+.3f}", f"{sm['ilt_gain_big_mean'] - sm['ilt_gain_81_mean']:+.3f}")
+        c[2].metric('경계 보정 평균 개선', f"{sm['edge_gain_big_mean']:+.3f}", f"{sm['edge_gain_big_mean'] - sm['edge_gain_81_mean']:+.3f}")
+        st.caption(M_.get('note', ''))
+    if N_:
+        st.write('**넓은 영역(161 px)에서 ILT 재최적화** — 최저 노광량 IoU')
+        st.dataframe(pd.DataFrame(N_['rows'])[['pattern', 'before_worst', 'old_mask_worst', 'reopt_worst', 'gain_old_mask', 'gain_reopt', 'seconds']].round(3), hide_index=True, width='stretch')
     K = _jload(R / 'K_boundary_cause.json')
     if K:
         kd = pd.DataFrame(K['cases']).groupby('NA').max(numeric_only=True).reset_index()
